@@ -3,440 +3,1301 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Anbudan Digital Studio | தெய்வத்தான் ஆகா தெனினும் முயற்சிதன் மெய்வருத்தக் கூலி தரும்.</title>
-  <meta name="description" content="Anbudan Digital Studio - Kanchipuram Photography, Videography, Albums & Studio Delivery Portal" />
+  <title>Anbudan Digital Studio | Ninaivugalai Vaazhvaga Maatrom</title>
+  <meta name="description" content="Anbudan Digital Studio — Photography, Videography, Cinematic Films, Albums & Digital Printing in Kanchipuram, Tamil Nadu." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
   <style>
     :root {
-      --bg-obsidian: #0d0d0d;
-      --bg-surface: #161616;
-      --bg-card: #1e1e1e;
-      --border-subtle: #2d2d2d;
-      --border-gold: rgba(212, 175, 55, 0.45);
-      --gold-primary: #d4af37;
-      --gold-bright: #ffd700;
-      --text-white: #f7f5ef;
-      --text-muted: #b5b0a4;
-      --success: #2ea043;
+      --bg-obsidian: #0D0D0D;
+      --bg-surface: #1A1A1A;
+      --border-subtle: #2E2614;
+      --border-gold: rgba(212, 175, 55, 0.55);
+      --gold-primary: #D4AF37;
+      --gold-bright: #FFD700;
+      --gold-gradient: linear-gradient(135deg, #D4AF37 0%, #FFD700 100%);
+      --text-white: #FFFFFF;
+      --text-ivory: #F5F0E1;
+      --text-muted: #9E9E9E;
+      --success-green: #34C77B;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --shadow-gold: 0 12px 34px rgba(212, 175, 55, 0.14);
+      --shadow-card: 0 14px 32px rgba(0, 0, 0, 0.55);
+      --transition: all 0.24s ease;
     }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: "Plus Jakarta Sans", sans-serif;
-      background: radial-gradient(circle at top, #1d190e 0%, var(--bg-obsidian) 55%);
-      color: var(--text-white);
-      min-height: 100vh;
-    }
-    header {
-      border-bottom: 1px solid var(--border-gold);
-      background: rgba(13, 13, 13, 0.92);
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      padding: 14px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .brand { display: flex; align-items: center; gap: 12px; }
-    .brand img { width: 44px; height: 44px; object-fit: cover; border-radius: 8px; border: 1px solid var(--border-gold); }
-    .brand h1 { margin: 0; font-family: "Cinzel", serif; font-size: 1.15rem; color: var(--gold-bright); letter-spacing: 0.04em; }
-    .kural { font-size: 0.8rem; color: var(--text-muted); max-width: 520px; }
-    nav { display: flex; flex-wrap: wrap; gap: 8px; }
-    button, .btn {
-      font-family: inherit;
-      border-radius: 8px;
-      border: 1px solid var(--border-gold);
-      background: var(--bg-card);
-      color: var(--text-white);
-      padding: 9px 14px;
-      cursor: pointer;
-      font-weight: 600;
-      font-size: 0.9rem;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-    button.primary, .btn.primary {
-      background: linear-gradient(135deg, var(--gold-primary), var(--gold-bright));
-      color: #111;
-      border: none;
-    }
-    button.active { outline: 2px solid var(--gold-bright); }
-    main { max-width: 1060px; margin: 24px auto; padding: 0 18px 48px; }
-    .panel {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: 14px;
-      padding: 20px;
-      margin-bottom: 20px;
-    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: var(--bg-obsidian); color: var(--text-ivory); font-family: 'Plus Jakarta Sans', sans-serif; }
+    body { background: var(--bg-obsidian); color: var(--text-ivory); line-height: 1.6; min-height: 100vh; overflow-x: hidden; }
+    h1, h2, h3, h4, .font-display { font-family: 'Cinzel', Georgia, serif; letter-spacing: 0.02em; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+
+    .container { width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 20px; }
     .hidden { display: none !important; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: 12px;
-      padding: 16px;
+    .gold-text { background: var(--gold-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 20px; border-radius: var(--radius-sm); font-weight: 600; font-size: 0.9rem; cursor: pointer; border: 1px solid transparent; transition: var(--transition); white-space: nowrap; }
+    .btn-gold { background: var(--gold-gradient); color: #0D0D0D; }
+    .btn-gold:hover { transform: translateY(-1px); }
+    .btn-outline { background: transparent; color: var(--gold-primary); border-color: var(--border-gold); }
+    .btn-outline:hover { background: rgba(212, 175, 55, 0.12); color: var(--gold-bright); }
+    .btn-ghost { background: rgba(255, 255, 255, 0.05); color: var(--text-ivory); border-color: var(--border-subtle); }
+    .btn-danger { background: rgba(255, 92, 92, 0.14); color: #ff8585; border-color: rgba(255, 92, 92, 0.35); }
+    .btn-sm { padding: 7px 13px; font-size: 0.8rem; }
+
+    .form-group { display: grid; gap: 6px; }
+    .form-label { font-size: 0.8rem; font-weight: 600; color: var(--text-ivory); }
+    .input-field { width: 100%; background: #121212; border: 1px solid var(--border-subtle); color: var(--text-white); border-radius: var(--radius-sm); padding: 11px 13px; font-size: 0.92rem; outline: none; }
+    .input-field:focus { border-color: var(--gold-primary); }
+    .error-banner { background: rgba(255, 92, 92, 0.14); border: 1px solid rgba(255, 92, 92, 0.55); color: #ff7a7a; border-radius: var(--radius-sm); padding: 10px 12px; font-size: 0.84rem; font-weight: 600; }
+
+    .password-wrap { position: relative; display: flex; align-items: center; }
+    .password-wrap .input-field { padding-right: 46px; }
+    .eye-toggle-btn { position: absolute; right: 8px; background: transparent; border: none; color: var(--gold-primary); width: 34px; height: 34px; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
+    .eye-toggle-btn:hover { color: var(--gold-bright); background: rgba(212, 175, 55, 0.1); }
+
+    /* LOGIN */
+    .login-screen { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px 16px; background: radial-gradient(circle at 20% 20%, rgba(212, 175, 55, 0.15) 0%, transparent 45%), var(--bg-obsidian); }
+    .login-card { width: 100%; max-width: 500px; background: var(--bg-surface); border: 1px solid var(--border-gold); border-radius: var(--radius-lg); padding: 32px 26px; box-shadow: var(--shadow-gold); }
+    .login-brand { text-align: center; margin-bottom: 22px; }
+    .login-logo-box { width: 88px; height: 88px; margin: 0 auto 12px; border-radius: 18px; background: #101010; border: 1px solid var(--border-gold); display: flex; align-items: center; justify-content: center; padding: 6px; overflow: hidden; }
+    .login-logo-box img { width: 100%; height: 100%; object-fit: contain; }
+    .login-mode-tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; background: #101010; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 5px; margin-bottom: 20px; }
+    .login-mode-tab { background: transparent; border: none; color: var(--text-muted); font-size: 0.75rem; font-weight: 600; padding: 9px 4px; border-radius: 6px; cursor: pointer; }
+    .login-mode-tab.active { background: var(--gold-gradient); color: #0D0D0D; }
+    .login-helper-row { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--text-muted); }
+    .link-btn { background: none; border: none; color: var(--gold-primary); cursor: pointer; font-weight: 600; text-decoration: underline; }
+
+    /* HEADER */
+    .site-header { position: sticky; top: 0; z-index: 100; background: rgba(13, 13, 13, 0.94); backdrop-filter: blur(14px); border-bottom: 1px solid var(--border-subtle); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; height: 74px; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-logo-wrap { width: 46px; height: 46px; border-radius: 12px; background: #121212; border: 1px solid var(--border-gold); display: flex; align-items: center; justify-content: center; padding: 4px; overflow: hidden; }
+    .brand-logo-wrap img { width: 100%; height: 100%; object-fit: contain; }
+    .nav-links { display: flex; align-items: center; gap: 20px; }
+    .nav-links a, .nav-links button { background: none; border: none; color: var(--text-ivory); font-size: 0.9rem; font-weight: 500; cursor: pointer; }
+    .header-actions { display: flex; align-items: center; gap: 10px; }
+    .cart-trigger { display: inline-flex; align-items: center; gap: 8px; background: var(--bg-surface); border: 1px solid var(--border-gold); color: var(--text-white); padding: 8px 14px; border-radius: var(--radius-sm); cursor: pointer; font-weight: 600; font-size: 0.86rem; }
+    .cart-badge { background: var(--gold-gradient); color: #0D0D0D; font-size: 0.72rem; font-weight: 700; min-width: 20px; height: 20px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; padding: 0 5px; }
+    .profile-wrap { position: relative; }
+    .profile-trigger { background: var(--bg-surface); border: 1px solid var(--border-subtle); color: var(--text-ivory); padding: 8px 12px; border-radius: var(--radius-sm); cursor: pointer; font-size: 0.84rem; font-weight: 600; }
+    .profile-dropdown { position: absolute; right: 0; top: calc(100% + 8px); width: 230px; background: #161616; border: 1px solid var(--border-gold); border-radius: var(--radius-md); padding: 14px; box-shadow: var(--shadow-card); z-index: 150; display: none; }
+    .profile-dropdown.open { display: block; }
+    .mobile-menu-btn { display: none; background: var(--bg-surface); border: 1px solid var(--border-subtle); color: var(--gold-primary); padding: 8px 10px; border-radius: var(--radius-sm); cursor: pointer; }
+    .mobile-drawer { display: none; flex-direction: column; gap: 8px; padding: 14px 20px 18px; background: #121212; border-bottom: 1px solid var(--border-subtle); }
+    .mobile-drawer.open { display: flex; }
+    .mobile-drawer a, .mobile-drawer button { text-align: left; padding: 10px 12px; border-radius: var(--radius-sm); background: var(--bg-surface); border: 1px solid var(--border-subtle); color: var(--text-ivory); cursor: pointer; }
+
+    /* HERO & SECTIONS */
+    .hero { padding: 74px 0 68px; border-bottom: 1px solid var(--border-subtle); background: radial-gradient(circle at 18% 22%, rgba(212, 175, 55, 0.14) 0%, transparent 45%), var(--bg-obsidian); }
+    .hero-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 38px; align-items: center; }
+    .hero h1 { font-size: clamp(2rem, 4vw, 3.3rem); line-height: 1.15; color: var(--text-white); margin: 12px 0; }
+    .hero-tagline { font-family: 'Cinzel', Georgia, serif; font-style: italic; color: var(--gold-primary); font-size: 1.15rem; margin-bottom: 14px; }
+    .hero-desc { color: var(--text-muted); margin-bottom: 24px; max-width: 580px; }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
+    .hero-highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; max-width: 560px; }
+    .hero-stat { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 12px; }
+    .hero-stat strong { display: block; color: var(--gold-bright); }
+    .hero-stat span { font-size: 0.76rem; color: var(--text-muted); }
+    .hero-showcase-card { background: linear-gradient(160deg, #1E1A11 0%, #141414 100%); border: 1px solid var(--border-gold); border-radius: var(--radius-lg); padding: 26px; }
+    .hero-showcase-list { list-style: none; margin-top: 16px; display: grid; gap: 8px; font-size: 0.88rem; }
+
+    .section { padding: 68px 0; border-bottom: 1px solid var(--border-subtle); }
+    .section-header { text-align: center; max-width: 700px; margin: 0 auto 34px; }
+    .section-kicker { color: var(--gold-primary); font-size: 0.76rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 6px; }
+    .section-title { font-size: clamp(1.65rem, 3vw, 2.25rem); color: var(--text-white); margin-bottom: 8px; }
+    .section-subtitle { color: var(--text-muted); font-size: 0.94rem; }
+
+    /* WORKERS PORTAL */
+    .worker-portal-section { min-height: calc(100vh - 74px); padding: 44px 0 80px; }
+    .job-cards-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 20px; }
+    .job-card { background: var(--bg-surface); border: 1px solid var(--border-gold); border-radius: var(--radius-md); padding: 20px; display: grid; gap: 10px; }
+    .job-meta-row { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.84rem; }
+    .job-meta-pill { background: #121212; border: 1px solid var(--border-subtle); border-radius: 6px; padding: 5px 10px; }
+
+    /* SERVICES */
+    .services-toolbar { display: grid; gap: 14px; margin-bottom: 28px; }
+    .search-box-wrap { max-width: 520px; margin: 0 auto; width: 100%; }
+    .category-pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+    .cat-pill { background: var(--bg-surface); border: 1px solid var(--border-subtle); color: var(--text-ivory); padding: 7px 14px; border-radius: 999px; font-size: 0.82rem; cursor: pointer; }
+    .cat-pill.active { background: var(--gold-gradient); color: #0D0D0D; font-weight: 700; }
+    .services-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .service-card { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; }
+    .service-thumb { width: 100%; height: 150px; object-fit: cover; border-bottom: 1px solid var(--border-subtle); display: block; }
+    .service-body { padding: 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px; flex: 1; }
+    .service-cat-badge { display: inline-block; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; color: var(--gold-primary); background: rgba(212, 175, 55, 0.1); padding: 3px 9px; border-radius: 999px; margin-bottom: 8px; }
+    .service-footer { display: flex; align-items: center; justify-content: space-between; padding-top: 12px; border-top: 1px solid var(--border-subtle); }
+    .service-price { font-size: 1.2rem; font-weight: 700; color: var(--gold-bright); }
+    .offers-banner { margin-top: 28px; background: #19150e; border: 1px solid var(--border-gold); border-radius: var(--radius-md); padding: 18px 22px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; }
+    .coupon-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .coupon-chip { padding: 6px 12px; border-radius: var(--radius-sm); border: 1px dashed var(--gold-primary); font-size: 0.82rem; }
+
+    /* ALBUM */
+    .pin-card { max-width: 480px; margin: 0 auto; background: var(--bg-surface); border: 1px solid var(--border-gold); border-radius: var(--radius-lg); padding: 28px; text-align: center; }
+    .pin-form { display: flex; gap: 10px; margin-top: 16px; }
+    .no-protect { user-select: none; -webkit-user-select: none; }
+    .gallery-topbar { background: var(--bg-surface); border: 1px solid var(--border-gold); border-radius: var(--radius-md); padding: 16px 20px; margin-bottom: 16px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; }
+    .filter-tabs { display: inline-flex; background: #101010; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 4px; }
+    .filter-tab { background: none; border: none; color: var(--text-muted); padding: 6px 12px; border-radius: 6px; font-size: 0.82rem; font-weight: 600; cursor: pointer; }
+    .filter-tab.active { background: var(--gold-gradient); color: #0D0D0D; }
+    .album-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+    .photo-card { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); overflow: hidden; }
+    .photo-card.selected { border-color: var(--gold-bright); }
+    .photo-frame { position: relative; aspect-ratio: 4 / 3; overflow: hidden; cursor: zoom-in; }
+    .photo-frame img.preview-photo { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; -webkit-user-drag: none; }
+    .photo-shield { position: absolute; inset: 0; z-index: 12; }
+    .photo-watermark { position: absolute; inset: -45%; z-index: 10; pointer-events: none; display: flex; flex-wrap: wrap; align-content: center; justify-content: center; gap: 20px 26px; transform: rotate(-28deg); opacity: 0.24; }
+    .wm-tile { display: inline-flex; align-items: center; gap: 5px; font-family: 'Cinzel', serif; font-size: 0.66rem; font-weight: 700; color: #fff; }
+    .wm-tile img { width: 16px; height: 16px; object-fit: contain; }
+    .photo-heart-btn { position: absolute; top: 10px; right: 10px; z-index: 20; width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.4); background: rgba(13,13,13,0.75); color: #fff; cursor: pointer; }
+    .photo-heart-btn.selected { background: var(--gold-gradient); color: #0D0D0D; }
+    .photo-meta { padding: 10px 12px; display: flex; justify-content: space-between; font-family: monospace; font-size: 0.8rem; }
+
+    /* CONTACT & FOOTER */
+    .contact-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .contact-card { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 24px; }
+    .site-footer { background: #080808; padding: 26px 0; }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; font-size: 0.85rem; color: var(--text-muted); }
+    .floating-wa { position: fixed; right: 20px; bottom: 20px; z-index: 90; display: inline-flex; align-items: center; gap: 8px; background: var(--gold-gradient); color: #0D0D0D; font-weight: 700; padding: 13px 18px; border-radius: 999px; box-shadow: 0 10px 26px rgba(212, 175, 55, 0.35); }
+
+    /* DRAWER & MODALS */
+    .drawer-backdrop { position: fixed; inset: 0; z-index: 200; background: rgba(0,0,0,0.75); display: none; justify-content: flex-end; }
+    .drawer-backdrop.open { display: flex; }
+    .cart-drawer { width: 100%; max-width: 470px; background: #131313; border-left: 1px solid var(--border-gold); height: 100%; display: flex; flex-direction: column; }
+    .drawer-header { padding: 18px 20px; border-bottom: 1px solid var(--border-subtle); display: flex; justify-content: space-between; align-items: center; }
+    .drawer-body { flex: 1; overflow-y: auto; padding: 18px 20px; display: flex; flex-direction: column; gap: 14px; }
+    .cart-item { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 12px; display: grid; gap: 8px; }
+    .qty-controls { display: inline-flex; align-items: center; gap: 8px; background: #101010; border: 1px solid var(--border-subtle); border-radius: 6px; padding: 2px 6px; }
+    .qty-btn { background: none; border: none; color: var(--gold-bright); width: 24px; height: 24px; cursor: pointer; font-weight: 700; }
+    .summary-box { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 14px; display: grid; gap: 6px; }
+    .advance-highlight { background: rgba(212, 175, 55, 0.12); border: 1px solid rgba(212, 175, 55, 0.35); border-radius: 8px; padding: 10px 12px; font-size: 0.86rem; }
+    .gpay-card { background: #1a160f; border: 1px solid var(--border-gold); border-radius: var(--radius-md); padding: 14px; display: grid; gap: 10px; }
+    .qr-box { width: 92px; height: 92px; border-radius: 8px; background: #fff; padding: 4px; overflow: hidden; flex-shrink: 0; }
+    .qr-box img { width: 100%; height: 100%; object-fit: contain; }
+
+    .modal-backdrop { position: fixed; inset: 0; z-index: 300; background: rgba(0,0,0,0.84); display: none; align-items: center; justify-content: center; padding: 16px; }
+    .modal-backdrop.open { display: flex; }
+    .modal-card { width: 100%; max-width: 1120px; background: #141414; border: 1px solid var(--border-gold); border-radius: var(--radius-lg); padding: 24px; max-height: 92vh; overflow-y: auto; }
+    .modal-header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 14px; margin-bottom: 18px; border-bottom: 1px solid var(--border-subtle); }
+    .icon-close { background: var(--bg-surface); border: 1px solid var(--border-subtle); color: var(--text-ivory); width: 34px; height: 34px; border-radius: 8px; cursor: pointer; }
+
+    .lightbox-card { position: relative; width: 100%; max-width: 900px; background: #111; border: 1px solid var(--border-gold); border-radius: var(--radius-md); overflow: hidden; }
+    .lightbox-stage { position: relative; height: min(68vh, 540px); background: #080808; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+    .lightbox-stage img.lightbox-main-img { max-width: 100%; max-height: 100%; object-fit: contain; pointer-events: none; -webkit-user-drag: none; }
+    .lightbox-nav { position: absolute; top: 50%; transform: translateY(-50%); z-index: 25; width: 42px; height: 42px; border-radius: 50%; background: rgba(13,13,13,0.8); border: 1px solid var(--border-gold); color: var(--gold-bright); cursor: pointer; font-size: 1.3rem; }
+    .lightbox-prev { left: 12px; } .lightbox-next { right: 12px; }
+    .lightbox-bar { padding: 14px 18px; display: flex; justify-content: space-between; align-items: center; gap: 10px; background: var(--bg-surface); }
+
+    /* OWNER PORTAL */
+    .owner-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .owner-tab { background: var(--bg-surface); border: 1px solid var(--border-subtle); color: var(--text-ivory); padding: 8px 14px; border-radius: var(--radius-sm); font-size: 0.84rem; font-weight: 600; cursor: pointer; }
+    .owner-tab.active { background: var(--gold-gradient); color: #0D0D0D; }
+    .owner-grid-2 { display: grid; grid-template-columns: 350px 1fr; gap: 20px; align-items: start; }
+    .owner-box { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 18px; }
+    .owner-list { display: grid; gap: 10px; }
+    .owner-row { background: #121212; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 12px 14px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+    .ledger-summary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .ledger-stat { background: #121212; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 12px; }
+    .status-badge { font-size: 0.72rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; text-transform: uppercase; }
+    .status-Pending, .status-Assigned { background: rgba(245,166,35,0.16); color: #F5A623; }
+    .status-Confirmed, .status-InProgress { background: rgba(212,175,55,0.18); color: #FFD700; }
+    .status-Completed { background: rgba(52,199,123,0.16); color: #34C77B; }
+
+    .toast-stack { position: fixed; top: 84px; right: 18px; z-index: 500; display: grid; gap: 8px; }
+    .toast { background: #19150e; border: 1px solid var(--gold-primary); color: #fff; padding: 11px 15px; border-radius: var(--radius-sm); font-size: 0.85rem; }
+
+    @media (max-width: 1024px) {
+      .hero-grid, .services-grid, .owner-grid-2, .job-cards-grid { grid-template-columns: 1fr; }
+      .album-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
-    label { display: block; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 6px; }
-    input, select, textarea {
-      width: 100%;
-      padding: 10px 12px;
-      border-radius: 8px;
-      border: 1px solid var(--border-subtle);
-      background: #111;
-      color: var(--text-white);
-      font-family: inherit;
-      margin-bottom: 12px;
-    }
-    .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
-    .badge {
-      display: inline-block;
-      padding: 3px 9px;
-      border-radius: 999px;
-      font-size: 0.78rem;
-      background: rgba(212, 175, 55, 0.16);
-      color: var(--gold-bright);
-      border: 1px solid var(--border-gold);
-    }
-    .notice {
-      padding: 12px 14px;
-      border-radius: 10px;
-      background: rgba(46, 160, 67, 0.14);
-      border: 1px solid rgba(46, 160, 67, 0.45);
-      color: #d7f7dc;
-      margin-top: 12px;
-      font-size: 0.9rem;
-    }
-    footer {
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.85rem;
-      padding: 20px;
-      border-top: 1px solid var(--border-subtle);
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .mobile-menu-btn { display: inline-flex; }
+      .contact-grid, .hero-highlights, .ledger-summary, .album-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="brand">
-      <img src="logo.png" alt="Anbudan Digital Studio Logo" onerror="this.style.display='none'" />
-      <div>
-        <h1>Anbudan Digital Studio</h1>
-        <div class="kural">தெய்வத்தான் ஆகா தெனினும் முயற்சிதன் மெய்வருத்தக் கூலி தரும்.</div>
+  <div id="toastStack" class="toast-stack" aria-live="polite"></div>
+
+  <!-- LOGIN PAGE -->
+  <main id="loginPage" class="login-screen">
+    <div class="login-card">
+      <div class="login-brand">
+        <div class="login-logo-box"><img src="logo.png" alt="Anbudan Digital Studio" onerror="this.style.display='none'" /></div>
+        <h1 class="font-display" style="font-size:1.45rem; color:#fff;">Anbudan Digital Studio</h1>
+        <p style="font-family:'Cinzel',serif; font-style:italic; color:var(--gold-primary);">“தெய்வத்தான் ஆகா தெனினும் முயற்சிதன் மெய்வருத்தக் கூலி தரும்</p>
+        <div style="font-size:0.75rem; color:var(--text-muted); margin-top:4px;">Kanchipuram, Tamil Nadu</div>
       </div>
+
+      <div class="login-mode-tabs">
+        <button type="button" class="login-mode-tab active" data-mode="customer" onclick="switchLoginMode('customer')">Customer</button>
+        <button type="button" class="login-mode-tab" data-mode="album" onclick="switchLoginMode('album')">Album</button>
+        <button type="button" class="login-mode-tab" data-mode="worker" onclick="switchLoginMode('worker')">Workers</button>
+        <button type="button" class="login-mode-tab" data-mode="owner" onclick="switchLoginMode('owner')">Owner</button>
+      </div>
+
+      <!-- FREE CUSTOMER LOGIN: MOBILE NUMBER + OWNER-GENERATED PIN -->
+      <form id="customerPinLoginForm" onsubmit="handleCustomerPinLogin(event)" style="display:grid; gap:14px;">
+        <div class="form-group">
+          <label class="form-label" for="loginMobileInput">10-Digit Mobile Number</label>
+          <input type="text" id="loginMobileInput" class="input-field" placeholder="Enter your 10-digit mobile number" maxlength="10" inputmode="numeric" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="loginCustomerPinInput">Customer PIN (from Studio Owner)</label>
+          <div class="password-wrap">
+            <input type="password" id="loginCustomerPinInput" class="input-field" placeholder="Enter your 4-digit PIN" maxlength="8" required />
+            <button type="button" class="eye-toggle-btn" aria-label="Show or hide PIN" onclick="toggleInputVisibility('loginCustomerPinInput', this)">👁</button>
+          </div>
+        </div>
+        <div id="customerErrorBox" class="error-banner hidden"></div>
+        <button type="submit" class="btn btn-gold" style="width:100%;">Login to Studio</button>
+        <div class="login-helper-row">
+          <span>Need a PIN? Contact studio</span>
+          <button type="button" class="link-btn" onclick="document.getElementById('loginMobileInput').value='9999999999'; document.getElementById('loginCustomerPinInput').value='1234';">Use Demo</button>
+        </div>
+      </form>
+
+      <!-- CLIENT ALBUM PIN -->
+      <form id="clientAlbumLoginForm" class="hidden" onsubmit="handleDirectAlbumLogin(event)" style="display:grid; gap:14px;">
+        <div class="form-group">
+          <label class="form-label" for="loginAlbumPinInput">Private Event Code / PIN</label>
+          <input type="text" id="loginAlbumPinInput" class="input-field" placeholder="Enter your Event PIN" style="text-transform:uppercase;" required />
+        </div>
+        <div id="albumLoginErrorBox" class="error-banner hidden"></div>
+        <button type="submit" class="btn btn-gold" style="width:100%;">Open Album Selection Gallery</button>
+        <div class="login-helper-row">
+          <span>Demo gallery available</span>
+          <button type="button" class="link-btn" onclick="document.getElementById('loginAlbumPinInput').value='DEMO2026'">Use DEMO2026</button>
+        </div>
+      </form>
+
+      <!-- WORKERS PORTAL -->
+      <form id="workerPortalLoginForm" class="hidden" onsubmit="handleWorkerPortalLogin(event)" style="display:grid; gap:14px;">
+        <div class="form-group">
+          <label class="form-label" for="loginWorkerNameInput">Worker Name or Mobile</label>
+          <input type="text" id="loginWorkerNameInput" class="input-field" placeholder="Enter your name to view assigned jobs" required />
+        </div>
+        <div id="workerErrorBox" class="error-banner hidden"></div>
+        <button type="submit" class="btn btn-gold" style="width:100%;">Open Workers Portal</button>
+      </form>
+
+      <!-- OWNER PORTAL -->
+      <form id="ownerPortalLoginForm" class="hidden" onsubmit="handleOwnerPortalLogin(event)" style="display:grid; gap:14px;">
+        <div class="form-group">
+          <label class="form-label" for="loginOwnerIdInput">Owner Portal ID</label>
+          <div class="password-wrap">
+            <input type="password" id="loginOwnerIdInput" class="input-field" placeholder="Enter Owner Portal ID" required />
+            <button type="button" class="eye-toggle-btn" aria-label="Show or hide Owner Portal ID" onclick="toggleInputVisibility('loginOwnerIdInput', this)">👁</button>
+          </div>
+        </div>
+        <div id="ownerErrorBox" class="error-banner hidden"></div>
+        <button type="submit" class="btn btn-gold" style="width:100%;">Enter Owner Portal</button>
+      </form>
     </div>
-    <nav>
-      <button type="button" data-view="services" class="active">Services &amp; Checkout</button>
-      <button type="button" data-view="login">Portal Login</button>
-      <button type="button" data-view="studio">Workers / Studio</button>
-      <button type="button" data-view="owner">Owner Portal</button>
-    </nav>
-  </header>
-
-  <main>
-    <!-- SERVICES & DIRECT OWNER CHECKOUT (NO QR / NO PAYMENT) -->
-    <section id="view-services" class="panel">
-      <div class="row">
-        <div>
-          <h2 style="margin:0 0 4px;">Book Your Event</h2>
-          <div style="color:var(--text-muted);font-size:0.9rem;">Payment is disabled on checkout. Submitting sends your details directly to the owner.</div>
-        </div>
-        <span class="badge">Direct Owner Handoff</span>
-      </div>
-
-      <div class="grid" id="services-list" style="margin-top:16px;"></div>
-
-      <form id="checkout-form" style="margin-top:20px;">
-        <h3>Checkout Details (Direct to Owner)</h3>
-        <div class="grid">
-          <div>
-            <label for="client-name">Customer Name</label>
-            <input id="client-name" required placeholder="Enter customer name" />
-          </div>
-          <div>
-            <label for="client-phone">Mobile / WhatsApp</label>
-            <input id="client-phone" required placeholder="10-digit mobile number" />
-          </div>
-          <div>
-            <label for="event-date">Event Date</label>
-            <input id="event-date" type="date" required />
-          </div>
-        </div>
-        <label for="event-notes">Selected Services &amp; Notes</label>
-        <textarea id="event-notes" rows="3" placeholder="Wedding photography, candid video, drone, album count..."></textarea>
-        <div class="row">
-          <button type="submit" class="primary">Checkout &amp; Send to Owner</button>
-          <button type="button" id="copy-summary-btn">Copy Details</button>
-        </div>
-        <div id="checkout-status" class="notice hidden"></div>
-      </form>
-    </section>
-
-    <!-- LOGIN (INCLUDES WORKERS / STUDIO) -->
-    <section id="view-login" class="panel hidden">
-      <h2 style="margin-top:0;">Portal Login</h2>
-      <form id="login-form">
-        <label for="login-role">Role</label>
-        <select id="login-role">
-          <option value="customer">Customer (PIN)</option>
-          <option value="studio">Workers / Studio</option>
-          <option value="owner">Owner</option>
-        </select>
-        <label for="login-mobile">Mobile Number</label>
-        <input id="login-mobile" required placeholder="Enter mobile number" />
-        <label for="login-pin">PIN / Passcode</label>
-        <input id="login-pin" type="password" required placeholder="Enter PIN" />
-        <button type="submit" class="primary">Sign In</button>
-      </form>
-      <div id="login-status" class="notice hidden"></div>
-    </section>
-
-    <!-- WORKERS / STUDIO DELIVERY & DOWNLOAD HUB -->
-    <section id="view-studio" class="panel hidden">
-      <div class="row">
-        <div>
-          <h2 style="margin:0 0 4px;">Workers / Studio — Final Video Downloads</h2>
-          <div style="color:var(--text-muted);font-size:0.9rem;">After editing is completed, the owner publishes videos here for studio/workers to download.</div>
-        </div>
-        <span class="badge" id="studio-session-badge">Studio Feed</span>
-      </div>
-      <div id="studio-videos-list" class="grid" style="margin-top:16px;"></div>
-    </section>
-
-    <!-- OWNER PORTAL: UPLOAD STUDIO VIDEOS & VIEW DIRECT CHECKOUTS -->
-    <section id="view-owner" class="panel hidden">
-      <h2 style="margin-top:0;">Owner Portal</h2>
-
-      <form id="upload-video-form" class="card" style="margin-bottom:18px;">
-        <h3 style="margin-top:0;">Upload Edited Video to Workers / Studio</h3>
-        <div class="grid">
-          <div>
-            <label for="vid-title">Event / Video Title</label>
-            <input id="vid-title" required placeholder="e.g., Karthik Wedding Teaser" />
-          </div>
-          <div>
-            <label for="vid-url">Direct Video / Google Drive Download Link</label>
-            <input id="vid-url" type="url" required placeholder="https://..." />
-          </div>
-        </div>
-        <button type="submit" class="primary">Publish to Workers / Studio</button>
-        <div id="upload-status" class="notice hidden"></div>
-      </form>
-
-      <div class="card">
-        <h3 style="margin-top:0;">Direct Checkout Inquiries</h3>
-        <div id="owner-inquiries"></div>
-      </div>
-    </section>
   </main>
 
-  <footer>
-    Anbudan Digital Studio, Kanchipuram &bull; தெய்வத்தான் ஆகா தெனினும் முயற்சிதன் மெய்வருத்தக் கூலி தரும்.
-  </footer>
+  <!-- MAIN APP -->
+  <div id="studioApp" class="hidden">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand">
+          <div class="brand-logo-wrap"><img src="logo.png" alt="Logo" onerror="this.style.display='none'" /></div>
+          <div>
+            <div class="font-display" style="font-weight:700; color:#fff;">Anbudan Digital Studio</div>
+            <div style="font-size:0.72rem; color:var(--gold-primary);">Kanchipuram, Tamil Nadu</div>
+          </div>
+        </a>
+
+        <nav class="nav-links" id="mainNavLinks">
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#album-selection">Album Selection</a>
+          <a href="#contact">Contact</a>
+          <span id="headerOwnerNavSlot"></span>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" id="headerCartBtn" class="cart-trigger" onclick="openCartDrawer()">
+            <span>Cart</span><span class="cart-badge" id="cartCountBadge">0</span>
+          </button>
+          <div class="profile-wrap">
+            <button type="button" class="profile-trigger" id="profileTriggerLabel" onclick="toggleProfileDropdown()">Profile</button>
+            <div id="profileDropdown" class="profile-dropdown">
+              <div id="profileRoleLabel" style="font-size:0.74rem; color:var(--gold-primary); font-weight:700; text-transform:uppercase;"></div>
+              <div id="profileIdentityLabel" style="font-size:0.88rem; color:#fff; font-weight:600; margin:4px 0 12px;"></div>
+              <div id="profileOwnerActionSlot" style="margin-bottom:8px;"></div>
+              <button type="button" class="btn btn-danger btn-sm" style="width:100%;" onclick="logoutUser()">Logout</button>
+            </div>
+          </div>
+          <button type="button" class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <a href="#home" onclick="toggleMobileMenu(false)">Home</a>
+        <a href="#services" onclick="toggleMobileMenu(false)">Services</a>
+        <a href="#album-selection" onclick="toggleMobileMenu(false)">Album Selection</a>
+        <a href="#contact" onclick="toggleMobileMenu(false)">Contact</a>
+        <span id="mobileOwnerNavSlot"></span>
+      </div>
+    </header>
+
+    <!-- WORKERS PORTAL -->
+    <section id="workerPortalView" class="worker-portal-section hidden">
+      <div class="container">
+        <div class="section-header" style="text-align:left; margin:0 0 20px;">
+          <div class="section-kicker">Crew Schedule</div>
+          <h2 class="section-title">Workers <span class="gold-text">Job Portal</span></h2>
+          <p class="section-subtitle" id="workerWelcomeText"></p>
+        </div>
+        <div id="workerJobsGrid" class="job-cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- CUSTOMER / OWNER STUDIO SECTIONS -->
+    <div id="publicStudioSections">
+      <section id="home" class="hero">
+        <div class="container hero-grid">
+          <div>
+            <div style="display:inline-flex; padding:6px 14px; border-radius:999px; background:rgba(212,175,55,0.12); border:1px solid rgba(212,175,55,0.35); color:var(--gold-bright); font-size:0.78rem; font-weight:600;">✦ Kanchipuram, Tamil Nadu</div>
+            <h1>Crafting Timeless <span class="gold-text">Visual Legacies</span></h1>
+            <p class="hero-tagline">“தெய்வத்தான் ஆகா தெனினும் முயற்சிதன் மெய்வருத்தக் கூலி தரும்</p>
+            <p class="hero-desc">Photography, cinematic videography, 4K drone coverage, custom albums, photo framing, and instant digital printing.</p>
+            <div class="hero-ctas">
+              <a href="#services" class="btn btn-gold">Browse Services</a>
+              <a href="#album-selection" class="btn btn-outline">Select Album Photos</a>
+            </div>
+            <div class="hero-highlights">
+              <div class="hero-stat"><strong>4K Cinema</strong><span>Candid &amp; Drone</span></div>
+              <div class="hero-stat"><strong>15% Advance</strong><span>Date Locking</span></div>
+              <div class="hero-stat"><strong>Instant Lab</strong><span>Passport &amp; Xerox</span></div>
+            </div>
+          </div>
+          <div class="hero-showcase-card">
+            <h3 class="font-display" style="color:#fff; font-size:1.25rem;">Anbudan Signature Studio</h3>
+            <ul class="hero-showcase-list">
+              <li><span class="gold-text">✓</span> Transparent ₹ Package Rates &amp; Coupons</li>
+              <li><span class="gold-text">✓</span> 15% GPay / UPI Advance Locking</li>
+              <li><span class="gold-text">✓</span> Watermarked No-Download Album Proofing</li>
+              <li><span class="gold-text">✓</span> Direct WhatsApp Booking Export</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-kicker">Curated Studio Offerings</div>
+            <h2 class="section-title">Services &amp; <span class="gold-text">Packages</span></h2>
+          </div>
+          <div class="services-toolbar">
+            <div class="search-box-wrap">
+              <input type="text" id="serviceSearchInput" class="input-field" placeholder="Search wedding, drone, passport, xerox, albums..." oninput="renderServices()" />
+            </div>
+            <div id="categoryPills" class="category-pills"></div>
+          </div>
+          <div id="servicesGrid" class="services-grid"></div>
+          <div class="offers-banner">
+            <div><strong style="color:#fff;">Active Coupons</strong><p style="color:var(--text-muted); font-size:0.85rem;">Apply inside your booking cart.</p></div>
+            <div class="coupon-chips" id="publicCouponChips"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="album-selection" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-kicker">Private Proofing Lounge</div>
+            <h2 class="section-title">Client Album <span class="gold-text">Photo Selection</span></h2>
+          </div>
+          <div id="albumPinView" class="pin-card">
+            <h3 class="font-display" style="color:#fff;">Unlock Event Gallery</h3>
+            <form class="pin-form" onsubmit="handleAlbumUnlock(event)">
+              <input type="text" id="albumPinInput" class="input-field" placeholder="Enter Event PIN" style="text-transform:uppercase;" required />
+              <button type="submit" class="btn btn-gold">Unlock</button>
+            </form>
+            <div style="margin-top:12px; font-size:0.82rem; color:var(--text-muted);">
+              Demo PIN: <button type="button" class="link-btn" onclick="document.getElementById('albumPinInput').value='DEMO2026'">DEMO2026</button>
+            </div>
+          </div>
+          <div id="albumGalleryView" class="hidden no-protect" oncontextmenu="return false">
+            <div class="gallery-topbar">
+              <div>
+                <h3 id="activeAlbumTitle" class="font-display" style="color:#fff;">Album</h3>
+                <div id="selectionCounterText" style="color:var(--gold-bright); font-weight:600; font-size:0.9rem;"></div>
+              </div>
+              <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+                <div class="filter-tabs">
+                  <button type="button" class="filter-tab active" id="tabAllPhotos" onclick="setGalleryFilter('all')">All</button>
+                  <button type="button" class="filter-tab" id="tabSelectedPhotos" onclick="setGalleryFilter('selected')">Selected</button>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" onclick="copySelectedFilenames()">Copy Filenames</button>
+                <button type="button" class="btn btn-gold btn-sm" onclick="sendSelectionToWhatsApp()">Send to WhatsApp</button>
+                <button type="button" class="btn btn-ghost btn-sm" onclick="lockAlbumGallery()">Lock</button>
+              </div>
+            </div>
+            <div id="albumPhotoGrid" class="album-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-card"><h3>Studio Address</h3><p style="color:var(--text-muted);">Kanchipuram, Tamil Nadu</p></div>
+            <div class="contact-card">
+              <h3>Phone &amp; WhatsApp Desk</h3>
+              <p style="color:var(--text-muted);">+919345502753</p>
+              <a id="contactWaDirectLink" href="#" target="_blank" rel="noopener" class="btn btn-outline btn-sm" style="margin-top:10px;">Message on WhatsApp</a>
+            </div>
+            <div class="contact-card"><h3>Studio Hours</h3><p style="color:var(--text-muted);">Mon–Sun: 9:00 AM – 9:00 PM</p></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div><strong style="color:var(--text-ivory);">Anbudan Digital Studio</strong> — <em>“தெய்வத்தான் ஆகா தெனினும் முயற்சிதன் மெய்வருத்தக் கூலி தரும்</em></div>
+        <div>© <span id="currentYear"></span> Anbudan Digital Studio, Kanchipuram, Tamil Nadu.</div>
+      </div>
+    </footer>
+
+    <a id="floatingWaBtn" href="#" target="_blank" rel="noopener" class="floating-wa">Book on WhatsApp</a>
+  </div>
+
+  <!-- CART DRAWER -->
+  <div id="cartBackdrop" class="drawer-backdrop" onclick="if(event.target===this) closeCartDrawer()">
+    <aside class="cart-drawer">
+      <div class="drawer-header">
+        <h3 class="font-display" style="color:#fff;">Booking Cart &amp; Advance</h3>
+        <button type="button" class="icon-close" onclick="closeCartDrawer()">✕</button>
+      </div>
+      <div class="drawer-body" id="cartDrawerBody"></div>
+    </aside>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div id="lightboxModal" class="modal-backdrop no-protect" oncontextmenu="return false" onclick="if(event.target===this) closeLightbox()">
+    <div class="lightbox-card">
+      <div class="lightbox-stage">
+        <img id="lightboxImg" class="lightbox-main-img" src="" alt="Proof" draggable="false" />
+        <div class="photo-watermark" id="lightboxWatermark"></div>
+        <div class="photo-shield" oncontextmenu="return false"></div>
+        <button type="button" class="lightbox-nav lightbox-prev" onclick="navigateLightbox(-1)">‹</button>
+        <button type="button" class="lightbox-nav lightbox-next" onclick="navigateLightbox(1)">›</button>
+      </div>
+      <div class="lightbox-bar">
+        <div id="lightboxFilename" style="font-family:monospace; font-weight:700; color:#fff;"></div>
+        <div style="display:flex; gap:8px;">
+          <button type="button" id="lightboxSelectBtn" class="btn btn-gold btn-sm" onclick="toggleCurrentLightboxSelect()">Select Photo</button>
+          <button type="button" class="icon-close" onclick="closeLightbox()">✕</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OWNER PORTAL MODAL -->
+  <div id="ownerPortalModal" class="modal-backdrop" onclick="if(event.target===this) closeOwnerPortal()">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h3 class="font-display" style="color:#fff; font-size:1.3rem;">Anbudan Studio — Owner Portal</h3>
+          <span style="font-size:0.78rem; color:var(--gold-primary);">Manage customer PINs, worker jobs, services, coupons, albums, bookings &amp; ledger</span>
+        </div>
+        <button type="button" class="icon-close" onclick="closeOwnerPortal()">✕</button>
+      </div>
+      <div class="owner-tabs">
+        <button type="button" class="owner-tab active" data-tab="customers" onclick="switchOwnerTab('customers')">Customer PINs</button>
+        <button type="button" class="owner-tab" data-tab="jobs" onclick="switchOwnerTab('jobs')">Workers &amp; Jobs</button>
+        <button type="button" class="owner-tab" data-tab="services" onclick="switchOwnerTab('services')">Services &amp; Rates</button>
+        <button type="button" class="owner-tab" data-tab="coupons" onclick="switchOwnerTab('coupons')">Coupons</button>
+        <button type="button" class="owner-tab" data-tab="albums" onclick="switchOwnerTab('albums')">Album Galleries</button>
+        <button type="button" class="owner-tab" data-tab="bookings" onclick="switchOwnerTab('bookings')">Bookings &amp; Ledger</button>
+      </div>
+      <div id="ownerTabContent"></div>
+    </div>
+  </div>
 
   <script>
-    const OWNER_WHATSAPP = "919345502753";
-    const STUDIO_KURAL = "தெய்வத்தான் ஆகா தெனினும் முயற்சிதன் மெய்வருத்தக் கூலி தரும்.";
-    const STORAGE_KEYS = {
-      videos: "ads_studio_videos_v1",
-      inquiries: "ads_inquiries_v1",
-      session: "ads_session_v1"
+    const STUDIO_CONFIG = {
+      studioName: "Anbudan Digital Studio",
+      whatsappNumber: "919345502753",
+      upiId: "anbudanstudio@okaxis",
+      ownerPortalId: "Anbudan@020676",
+      advanceRate: 0.15,
+      watermarkText: "ANBUDAN DIGITAL STUDIO"
     };
 
-    const SERVICES = [
-      { id: "wedding", name: "Wedding Photography & Film", desc: "Traditional + candid coverage, highlights & album proofing." },
-      { id: "drone", name: "Aerial Drone Videography", desc: "4K aerial sequences for ceremonies and receptions." },
-      { id: "edit", name: "Post-Production & Color Grading", desc: "Teasers, full edits, and studio delivery package." }
+    const SERVICE_CATEGORIES = [
+      "All", "Photography", "Videography", "Cinematic Films", "Drone", "Albums",
+      "Live Stream", "Baby & Maternity", "Birthday", "Editing",
+      "Gifts & Framing", "Passport Photos", "Printing & Xerox"
     ];
 
-    const selectedServices = new Set(["wedding"]);
+    const STORAGE_KEYS = {
+      session: "ads_session_v4",
+      customers: "ads_customers_v1",
+      services: "ads_services_v2",
+      coupons: "ads_coupons_v2",
+      albums: "ads_albums_v2",
+      bookings: "ads_bookings_v2",
+      ledger: "ads_ledger_v2",
+      jobs: "ads_worker_jobs_v1",
+      cart: "ads_cart_v2"
+    };
 
-    function loadJSON(key, fallback) {
-      try { return JSON.parse(localStorage.getItem(key)) ?? fallback; }
-      catch { return fallback; }
+    const DEFAULT_CUSTOMERS = [
+      { id: "cust-demo", name: "Demo Customer", phone: "9999999999", pin: "1234", createdAt: new Date().toISOString().split("T")[0] }
+    ];
+
+    const DEFAULT_SERVICES = [
+      { id: "srv-1", name: "Premium Wedding Package", category: "Photography", price: 45000, imageUrl: "", description: "Candid, Traditional, Drone & 2 Luxury Albums." },
+      { id: "srv-2", name: "Pre-Wedding Outdoor Shoot", category: "Cinematic Films", price: 15000, imageUrl: "", description: "1-Day outdoor shoot with cinematic highlight film." },
+      { id: "srv-3", name: "Baby Shower / Valaikappu", category: "Baby & Maternity", price: 12000, imageUrl: "", description: "Traditional photos & ceremony videography." },
+      { id: "srv-4", name: "Birthday Shoot", category: "Birthday", price: 8000, imageUrl: "", description: "Event coverage & candid clicks." },
+      { id: "srv-5", name: "Maternity Shoot", category: "Baby & Maternity", price: 9000, imageUrl: "", description: "Styled portrait session & prints." },
+      { id: "srv-6", name: "Corporate Video Coverage", category: "Videography", price: 18000, imageUrl: "", description: "Promo shoot & editing." },
+      { id: "srv-7", name: "Drone Videography", category: "Drone", price: 6000, imageUrl: "", description: "4K aerial coverage." },
+      { id: "srv-8", name: "Photo Albums", category: "Albums", price: 5000, imageUrl: "", description: "Custom hardcover album printing." },
+      { id: "srv-9", name: "Video Editing & Color Grading", category: "Editing", price: 4000, imageUrl: "", description: "Cinematic cuts & grading." },
+      { id: "srv-10", name: "Live Streaming Coverage", category: "Live Stream", price: 7500, imageUrl: "", description: "HD live broadcast." },
+      { id: "srv-11", name: "Photo Framing & Custom Gifts", category: "Gifts & Framing", price: 1200, imageUrl: "", description: "Frames & custom gifts." },
+      { id: "srv-12", name: "Passport Size Photos", category: "Passport Photos", price: 150, imageUrl: "", description: "Instant studio print set." },
+      { id: "srv-13", name: "Color & B&W Xerox / Digital Print", category: "Printing & Xerox", price: 10, imageUrl: "", description: "Digital printing & copies." }
+    ];
+
+    const DEFAULT_COUPONS = [
+      { id: "cpn-1", code: "ANBU10", type: "percent", value: 10, minOrder: 1000, active: true },
+      { id: "cpn-2", code: "GOLD50", type: "flat", value: 50, minOrder: 100, active: true }
+    ];
+
+    const DEFAULT_ALBUMS = [
+      {
+        id: "alb-demo",
+        eventName: "Karthik & Divya — Kanchipuram Muhurtham",
+        pin: "DEMO2026",
+        maxSelection: 60,
+        photos: [
+          { id: "p-1", filename: "DSC0101.JPG", url: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=900&q=80" },
+          { id: "p-2", filename: "DSC0102.JPG", url: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80" },
+          { id: "p-3", filename: "DSC0103.JPG", url: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80" },
+          { id: "p-4", filename: "DSC0104.JPG", url: "https://images.unsplash.com/photo-1606216794074-735e91aa2c92?auto=format&fit=crop&w=900&q=80" }
+        ]
+      }
+    ];
+
+    const StudioDB = {
+      read(key, fallback) {
+        try {
+          const raw = localStorage.getItem(key);
+          if (!raw) {
+            if (fallback !== null) localStorage.setItem(key, JSON.stringify(fallback));
+            return fallback === null ? null : JSON.parse(JSON.stringify(fallback));
+          }
+          return JSON.parse(raw);
+        } catch {
+          return fallback === null ? null : JSON.parse(JSON.stringify(fallback));
+        }
+      },
+      write(key, d) { localStorage.setItem(key, JSON.stringify(d)); },
+      getSession() { return this.read(STORAGE_KEYS.session, null); },
+      saveSession(s) { s ? this.write(STORAGE_KEYS.session, s) : localStorage.removeItem(STORAGE_KEYS.session); },
+      getCustomers() { return this.read(STORAGE_KEYS.customers, DEFAULT_CUSTOMERS); },
+      saveCustomers(l) { this.write(STORAGE_KEYS.customers, l); },
+      getServices() { return this.read(STORAGE_KEYS.services, DEFAULT_SERVICES); },
+      saveServices(l) { this.write(STORAGE_KEYS.services, l); },
+      getCoupons() { return this.read(STORAGE_KEYS.coupons, DEFAULT_COUPONS); },
+      saveCoupons(l) { this.write(STORAGE_KEYS.coupons, l); },
+      getAlbums() { return this.read(STORAGE_KEYS.albums, DEFAULT_ALBUMS); },
+      saveAlbums(l) { this.write(STORAGE_KEYS.albums, l); },
+      getBookings() { return this.read(STORAGE_KEYS.bookings, []); },
+      saveBookings(l) { this.write(STORAGE_KEYS.bookings, l); },
+      getLedger() { return this.read(STORAGE_KEYS.ledger, []); },
+      saveLedger(l) { this.write(STORAGE_KEYS.ledger, l); },
+      getJobs() { return this.read(STORAGE_KEYS.jobs, []); },
+      saveJobs(l) { this.write(STORAGE_KEYS.jobs, l); },
+      getCart() { return this.read(STORAGE_KEYS.cart, []); },
+      saveCart(l) { this.write(STORAGE_KEYS.cart, l); }
+    };
+
+    let activeCategory = "All";
+    let appliedCouponCode = "";
+    let activeBookingPaymentId = null;
+    let unlockedAlbumId = null;
+    let galleryFilter = "all";
+    let selectedPhotoMap = {};
+    let lightboxIndex = 0;
+    let currentOwnerTab = "customers";
+    let editingServiceId = null;
+
+    function formatINR(n) { return "₹" + Number(n || 0).toLocaleString("en-IN"); }
+    function escapeHtml(s) { return String(s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;"); }
+    function showToast(msg) {
+      const el = document.createElement("div");
+      el.className = "toast"; el.textContent = msg;
+      document.getElementById("toastStack").appendChild(el);
+      setTimeout(() => el.remove(), 3000);
     }
-    function saveJSON(key, value) {
-      localStorage.setItem(key, JSON.stringify(value));
+    function buildWhatsAppUrl(msg, phone = STUDIO_CONFIG.whatsappNumber) {
+      const digits = String(phone).replace(/\D/g, "");
+      const withCountry = digits.length === 10 ? "91" + digits : digits;
+      return `https://wa.me/${withCountry}?text=${encodeURIComponent(msg)}`;
+    }
+    function generateWatermarkMarkup() {
+      const tile = `<span class="wm-tile"><img src="logo.png" alt="" draggable="false" onerror="this.style.display='none'" /><span>${escapeHtml(STUDIO_CONFIG.watermarkText)}</span></span>`;
+      return Array.from({ length: 12 }).map(() => tile).join("");
+    }
+    function toggleInputVisibility(inputId, btn) {
+      const inp = document.getElementById(inputId);
+      if (!inp) return;
+      const show = inp.type === "password";
+      inp.type = show ? "text" : "password";
+      btn.textContent = show ? "🙈" : "👁";
     }
 
-    function switchView(viewName) {
-      document.querySelectorAll("main > section").forEach(sec => {
-        sec.classList.toggle("hidden", sec.id !== `view-${viewName}`);
+    // AUTH (CUSTOMER NUMBER + OWNER-GENERATED PIN)
+    function switchLoginMode(mode) {
+      document.querySelectorAll(".login-mode-tab").forEach(t => t.classList.toggle("active", t.dataset.mode === mode));
+      document.getElementById("customerPinLoginForm").classList.toggle("hidden", mode !== "customer");
+      document.getElementById("clientAlbumLoginForm").classList.toggle("hidden", mode !== "album");
+      document.getElementById("workerPortalLoginForm").classList.toggle("hidden", mode !== "worker");
+      document.getElementById("ownerPortalLoginForm").classList.toggle("hidden", mode !== "owner");
+      clearLoginErrors();
+    }
+    function clearLoginErrors() {
+      ["customerErrorBox","albumLoginErrorBox","workerErrorBox","ownerErrorBox"].forEach(id => {
+        const el = document.getElementById(id); el.textContent = ""; el.classList.add("hidden");
       });
-      document.querySelectorAll("header nav button").forEach(btn => {
-        btn.classList.toggle("active", btn.dataset.view === viewName);
-      });
-      if (viewName === "studio") renderStudioVideos();
-      if (viewName === "owner") renderOwnerInquiries();
+    }
+    function showLoginError(id, msg) { const el = document.getElementById(id); el.textContent = msg; el.classList.remove("hidden"); }
+
+    function handleCustomerPinLogin(e) {
+      e.preventDefault(); clearLoginErrors();
+      const phone = document.getElementById("loginMobileInput").value.replace(/\D/g, "");
+      const pin = document.getElementById("loginCustomerPinInput").value.trim();
+      if (phone.length !== 10) { showLoginError("customerErrorBox", "Enter a valid 10-digit mobile number."); return; }
+      const match = StudioDB.getCustomers().find(c => c.phone === phone && c.pin === pin);
+      if (!match) {
+        showLoginError("customerErrorBox", "Mobile number or PIN not found. Ask the studio owner to generate your PIN.");
+        return;
+      }
+      completeLogin({ role: "customer", phone: match.phone, customerName: match.name, label: `${match.name} (+91 ${match.phone})` }, false);
     }
 
-    document.querySelectorAll("header nav button").forEach(btn => {
-      btn.addEventListener("click", () => switchView(btn.dataset.view));
-    });
+    function handleDirectAlbumLogin(e) {
+      e.preventDefault(); clearLoginErrors();
+      const pin = document.getElementById("loginAlbumPinInput").value.trim().toUpperCase();
+      const match = StudioDB.getAlbums().find(a => a.pin.toUpperCase() === pin);
+      if (!match) { showLoginError("albumLoginErrorBox", "Event Code / PIN not found."); return; }
+      completeLogin({ role: "client", albumPin: match.pin, label: match.eventName }, false);
+    }
+    function handleWorkerPortalLogin(e) {
+      e.preventDefault(); clearLoginErrors();
+      const name = document.getElementById("loginWorkerNameInput").value.trim();
+      if (!name) { showLoginError("workerErrorBox", "Enter your name."); return; }
+      completeLogin({ role: "worker", workerName: name, label: name }, false);
+    }
+    function handleOwnerPortalLogin(e) {
+      e.preventDefault(); clearLoginErrors();
+      if (document.getElementById("loginOwnerIdInput").value.trim() !== STUDIO_CONFIG.ownerPortalId) {
+        showLoginError("ownerErrorBox", "Invalid Owner Portal ID."); return;
+      }
+      completeLogin({ role: "owner", label: "Studio Owner" }, true);
+    }
+    function completeLogin(session, openOwnerImmediately) {
+      StudioDB.saveSession(session);
+      applySessionState();
+      if (openOwnerImmediately) openOwnerPortal();
+    }
+    function logoutUser() {
+      StudioDB.saveSession(null);
+      document.getElementById("ownerPortalModal").classList.remove("open");
+      document.getElementById("profileDropdown").classList.remove("open");
+      document.getElementById("studioApp").classList.add("hidden");
+      document.getElementById("loginPage").classList.remove("hidden");
+      switchLoginMode("customer");
+    }
 
-    function renderServices() {
-      const wrap = document.getElementById("services-list");
-      wrap.innerHTML = SERVICES.map(s => {
-        const active = selectedServices.has(s.id);
-        return `
-          <div class="card">
-            <div class="row">
-              <strong>${s.name}</strong>
-              <button type="button" data-service="${s.id}" class="${active ? "primary" : ""}">
-                ${active ? "Selected" : "Add"}
-              </button>
-            </div>
-            <p style="color:var(--text-muted);font-size:0.88rem;margin:10px 0 0;">${s.desc}</p>
+    function applySessionState() {
+      const session = StudioDB.getSession();
+      if (!session) {
+        document.getElementById("loginPage").classList.remove("hidden");
+        document.getElementById("studioApp").classList.add("hidden");
+        return;
+      }
+      document.getElementById("loginPage").classList.add("hidden");
+      document.getElementById("studioApp").classList.remove("hidden");
+
+      const isOwner = session.role === "owner";
+      const isWorker = session.role === "worker";
+
+      document.getElementById("publicStudioSections").classList.toggle("hidden", isWorker);
+      document.getElementById("workerPortalView").classList.toggle("hidden", !isWorker);
+      document.getElementById("mainNavLinks").classList.toggle("hidden", isWorker);
+      document.getElementById("headerCartBtn").classList.toggle("hidden", isWorker);
+      document.getElementById("floatingWaBtn").classList.toggle("hidden", isWorker);
+
+      document.getElementById("headerOwnerNavSlot").innerHTML = isOwner
+        ? `<button type="button" class="gold-text" style="font-weight:700;" onclick="openOwnerPortal()">Owner Portal</button>` : "";
+      document.getElementById("mobileOwnerNavSlot").innerHTML = isOwner
+        ? `<button type="button" style="color:#FFD700; font-weight:700;" onclick="toggleMobileMenu(false); openOwnerPortal();">Owner Portal</button>` : "";
+      document.getElementById("profileOwnerActionSlot").innerHTML = isOwner
+        ? `<button type="button" class="btn btn-outline btn-sm" style="width:100%;" onclick="toggleProfileDropdown(false); openOwnerPortal();">Open Owner Portal</button>` : "";
+
+      const roleMap = { owner: "Studio Owner", worker: "Crew / Worker", client: "Client Album", customer: "Customer" };
+      document.getElementById("profileRoleLabel").textContent = roleMap[session.role] || "Customer";
+      document.getElementById("profileIdentityLabel").textContent = session.label || "";
+      document.getElementById("profileTriggerLabel").textContent = isOwner ? "Owner" : (isWorker ? "Worker" : "Profile");
+
+      if (isWorker) {
+        renderWorkerJobsView(session.workerName || session.label || "");
+      } else {
+        renderCategoryPills();
+        renderServices();
+        renderPublicCouponChips();
+        updateCartBadge();
+      }
+    }
+
+    function toggleProfileDropdown(force) { const dd = document.getElementById("profileDropdown"); typeof force === "boolean" ? dd.classList.toggle("open", force) : dd.classList.toggle("open"); }
+    function toggleMobileMenu(force) { const d = document.getElementById("mobileDrawer"); typeof force === "boolean" ? d.classList.toggle("open", force) : d.classList.toggle("open"); }
+
+    // WORKER VIEW
+    function renderWorkerJobsView(workerName) {
+      document.getElementById("workerWelcomeText").textContent = `Logged in as ${workerName}. Your assigned jobs:`;
+      const q = workerName.trim().toLowerCase();
+      const jobs = StudioDB.getJobs().filter(j => !q || (j.workerName || "").toLowerCase().includes(q) || (j.workerName || "").toLowerCase() === "all");
+      const grid = document.getElementById("workerJobsGrid");
+      if (!jobs.length) { grid.innerHTML = `<div class="owner-box" style="grid-column:1/-1; text-align:center;">No jobs assigned yet.</div>`; return; }
+      grid.innerHTML = jobs.map(j => {
+        const cls = j.status === "In Progress" ? "status-InProgress" : `status-${j.status}`;
+        return `<div class="job-card">
+          <div style="display:flex; justify-content:space-between;"><strong style="color:#fff; font-size:1.1rem;">${escapeHtml(j.title)}</strong><span class="status-badge ${cls}">${escapeHtml(j.status)}</span></div>
+          <div class="job-meta-row"><span class="job-meta-pill">📅 ${escapeHtml(j.date)}</span><span class="job-meta-pill">⏰ ${escapeHtml(j.time)}</span><span class="job-meta-pill">📍 ${escapeHtml(j.location)}</span></div>
+          ${j.notes ? `<p style="font-size:0.86rem; color:var(--text-muted);">${escapeHtml(j.notes)}</p>` : ""}
+          <div style="display:flex; gap:8px;">
+            <button type="button" class="btn btn-outline btn-sm" onclick="workerUpdateJobStatus('${escapeHtml(j.id)}','In Progress')">In Progress</button>
+            <button type="button" class="btn btn-gold btn-sm" onclick="workerUpdateJobStatus('${escapeHtml(j.id)}','Completed')">Completed</button>
           </div>
-        `;
+        </div>`;
       }).join("");
-
-      wrap.querySelectorAll("button[data-service]").forEach(btn => {
-        btn.addEventListener("click", () => {
-          const id = btn.dataset.service;
-          if (selectedServices.has(id)) selectedServices.delete(id);
-          else selectedServices.add(id);
-          syncNotesWithServices();
-          renderServices();
-        });
-      });
+    }
+    function workerUpdateJobStatus(id, status) {
+      const jobs = StudioDB.getJobs(); const t = jobs.find(j => j.id === id);
+      if (t) t.status = status; StudioDB.saveJobs(jobs);
+      const s = StudioDB.getSession(); if (s) renderWorkerJobsView(s.workerName || s.label || "");
+      showToast(`Status: ${status}`);
     }
 
-    function syncNotesWithServices() {
-      const notesEl = document.getElementById("event-notes");
-      const names = SERVICES.filter(s => selectedServices.has(s.id)).map(s => s.name);
-      if (!notesEl.value.trim() && names.length) {
-        notesEl.value = names.join(", ");
+    // PUBLIC STUDIO
+    function initBranding() {
+      const wa = buildWhatsAppUrl(`Hello ${STUDIO_CONFIG.studioName}, I would like to inquire about booking a service.`);
+      document.getElementById("floatingWaBtn").href = wa;
+      document.getElementById("contactWaDirectLink").href = wa;
+      document.getElementById("currentYear").textContent = new Date().getFullYear();
+    }
+    function renderCategoryPills() {
+      document.getElementById("categoryPills").innerHTML = SERVICE_CATEGORIES.map(c => `<button type="button" class="cat-pill ${activeCategory === c ? "active" : ""}" onclick="activeCategory='${escapeHtml(c)}'; renderCategoryPills(); renderServices();">${escapeHtml(c)}</button>`).join("");
+    }
+    function renderServices() {
+      const q = (document.getElementById("serviceSearchInput").value || "").toLowerCase();
+      const list = StudioDB.getServices().filter(s => (activeCategory === "All" || s.category === activeCategory) && (!q || s.name.toLowerCase().includes(q) || s.description.toLowerCase().includes(q)));
+      document.getElementById("servicesGrid").innerHTML = list.map(s => `
+        <article class="service-card">
+          ${s.imageUrl ? `<img class="service-thumb" src="${escapeHtml(s.imageUrl)}" alt="${escapeHtml(s.name)}" onerror="this.style.display='none'" />` : ""}
+          <div class="service-body">
+            <div><span class="service-cat-badge">${escapeHtml(s.category)}</span><h3 class="font-display" style="color:#fff; font-size:1.08rem;">${escapeHtml(s.name)}</h3><p style="color:var(--text-muted); font-size:0.86rem; margin-top:6px;">${escapeHtml(s.description)}</p></div>
+            <div class="service-footer"><span class="service-price">${formatINR(s.price)}</span><button type="button" class="btn btn-gold btn-sm" onclick="addToCart('${escapeHtml(s.id)}')">+ Add</button></div>
+          </div>
+        </article>`).join("");
+    }
+    function renderPublicCouponChips() {
+      document.getElementById("publicCouponChips").innerHTML = StudioDB.getCoupons().filter(c => c.active)
+        .map(c => `<div class="coupon-chip"><strong>${escapeHtml(c.code)}</strong> ${c.type === "percent" ? c.value + "% OFF" : formatINR(c.value) + " OFF"} above ${formatINR(c.minOrder)}</div>`).join("");
+    }
+
+    // CART
+    function updateCartBadge() { document.getElementById("cartCountBadge").textContent = StudioDB.getCart().reduce((a, b) => a + b.qty, 0); }
+    function addToCart(id) {
+      const s = StudioDB.getServices().find(x => x.id === id); if (!s) return;
+      const cart = StudioDB.getCart(); const ex = cart.find(c => c.serviceId === id);
+      ex ? ex.qty++ : cart.push({ serviceId: s.id, name: s.name, price: s.price, qty: 1 });
+      StudioDB.saveCart(cart); updateCartBadge(); showToast(`Added "${s.name}"`);
+    }
+    function updateCartQty(id, d) {
+      let cart = StudioDB.getCart(); const i = cart.find(c => c.serviceId === id); if (!i) return;
+      i.qty += d; if (i.qty <= 0) cart = cart.filter(c => c.serviceId !== id);
+      StudioDB.saveCart(cart); updateCartBadge(); renderCartDrawer();
+    }
+    function openCartDrawer() { document.getElementById("cartBackdrop").classList.add("open"); renderCartDrawer(); }
+    function closeCartDrawer() { document.getElementById("cartBackdrop").classList.remove("open"); }
+    function renderCartDrawer() {
+      const body = document.getElementById("cartDrawerBody");
+      const cart = StudioDB.getCart();
+      if (activeBookingPaymentId) {
+        const b = StudioDB.getBookings().find(x => x.id === activeBookingPaymentId);
+        if (b) {
+          body.innerHTML = `<div class="gpay-card">
+            <div style="display:flex; gap:12px; align-items:center;">
+              <div class="qr-box"><img src="qr.png" alt="QR" onerror="this.style.display='none'" /></div>
+              <div><strong style="color:var(--gold-bright);">15% Advance: ${formatINR(b.advanceAmount)}</strong><div style="font-size:0.8rem;">Booking: ${escapeHtml(b.id)}</div><div style="font-size:0.78rem; color:var(--text-muted);">UPI: ${escapeHtml(STUDIO_CONFIG.upiId)}</div></div>
+            </div>
+            <form onsubmit="submitPaymentReference(event)" style="display:grid; gap:8px;">
+              <input id="upiRefSubmitInput" class="input-field" value="${escapeHtml(b.upiRef || "")}" placeholder="Enter UPI Transaction Ref ID" required />
+              <button class="btn btn-outline btn-sm">Save Payment Reference</button>
+            </form>
+          </div>
+          <button class="btn btn-gold" onclick="sendConfirmedBookingToWhatsApp('${escapeHtml(b.id)}')">Send Booking to WhatsApp</button>
+          <button class="btn btn-ghost btn-sm" onclick="activeBookingPaymentId=null; closeCartDrawer();">Done</button>`;
+          return;
+        }
       }
-    }
+      if (!cart.length) { body.innerHTML = `<p style="color:var(--text-muted); text-align:center; padding:40px;">Cart is empty.</p>`; return; }
+      const subtotal = cart.reduce((a, b) => a + b.price * b.qty, 0);
+      let discount = 0;
+      const foundCoupon = appliedCouponCode ? StudioDB.getCoupons().find(c => c.code === appliedCouponCode && c.active && subtotal >= c.minOrder) : null;
+      if (foundCoupon) discount = foundCoupon.type === "percent" ? Math.round((subtotal * foundCoupon.value) / 100) : Math.min(subtotal, foundCoupon.value);
+      const total = Math.max(0, subtotal - discount);
+      const adv = Math.round(total * STUDIO_CONFIG.advanceRate);
+      const today = new Date().toISOString().split("T")[0];
+      const session = StudioDB.getSession();
 
-    function buildCheckoutPayload() {
-      const names = SERVICES.filter(s => selectedServices.has(s.id)).map(s => s.name);
-      return {
-        name: document.getElementById("client-name").value.trim(),
-        phone: document.getElementById("client-phone").value.trim(),
-        date: document.getElementById("event-date").value,
-        services: names,
-        notes: document.getElementById("event-notes").value.trim(),
-        payment: "Disabled (Direct Owner Handoff)",
-        createdAt: new Date().toLocaleString()
-      };
-    }
-
-    function formatWhatsAppText(p) {
-      return [
-        "Anbudan Digital Studio - Checkout Inquiry",
-        `Client: ${p.name}`,
-        `Mobile: ${p.phone}`,
-        `Event Date: ${p.date}`,
-        `Services: ${p.services.join(", ") || "Custom"}`,
-        `Notes: ${p.notes || "-"}`,
-        `Payment: ${p.payment}`,
-        STUDIO_KURAL
-      ].join("\n");
-    }
-
-    document.getElementById("checkout-form").addEventListener("submit", e => {
-      e.preventDefault();
-      const payload = buildCheckoutPayload();
-      const inquiries = loadJSON(STORAGE_KEYS.inquiries, []);
-      inquiries.unshift(payload);
-      saveJSON(STORAGE_KEYS.inquiries, inquiries);
-
-      const url = `https://wa.me/${OWNER_WHATSAPP}?text=${encodeURIComponent(formatWhatsAppText(payload))}`;
-      window.open(url, "_blank", "noopener,noreferrer");
-
-      const status = document.getElementById("checkout-status");
-      status.textContent = "Details saved and WhatsApp handoff opened for the owner (no payment collected).";
-      status.classList.remove("hidden");
-    });
-
-    document.getElementById("copy-summary-btn").addEventListener("click", async () => {
-      const text = formatWhatsAppText(buildCheckoutPayload());
-      try { await navigator.clipboard.writeText(text); } catch {}
-      const status = document.getElementById("checkout-status");
-      status.textContent = "Checkout summary copied to clipboard.";
-      status.classList.remove("hidden");
-    });
-
-    document.getElementById("login-form").addEventListener("submit", e => {
-      e.preventDefault();
-      const role = document.getElementById("login-role").value;
-      const mobile = document.getElementById("login-mobile").value.trim();
-      saveJSON(STORAGE_KEYS.session, { role, mobile, at: Date.now() });
-
-      const status = document.getElementById("login-status");
-      const label = role === "studio" ? "Workers / Studio" : role === "owner" ? "Owner" : "Customer";
-      status.textContent = `Signed in as ${label} (${mobile}).`;
-      status.classList.remove("hidden");
-
-      if (role === "studio") switchView("studio");
-      if (role === "owner") switchView("owner");
-    });
-
-    document.getElementById("upload-video-form").addEventListener("submit", e => {
-      e.preventDefault();
-      const title = document.getElementById("vid-title").value.trim();
-      const url = document.getElementById("vid-url").value.trim();
-      const videos = loadJSON(STORAGE_KEYS.videos, []);
-      videos.unshift({ id: Date.now(), title, url, uploadedAt: new Date().toLocaleString() });
-      saveJSON(STORAGE_KEYS.videos, videos);
-
-      e.target.reset();
-      const status = document.getElementById("upload-status");
-      status.textContent = "Video published to Workers / Studio.";
-      status.classList.remove("hidden");
-      renderStudioVideos();
-    });
-
-    function renderStudioVideos() {
-      const session = loadJSON(STORAGE_KEYS.session, null);
-      const badge = document.getElementById("studio-session-badge");
-      badge.textContent = session?.role === "studio" ? `Workers / Studio (${session.mobile})` : "Studio Feed";
-
-      const videos = loadJSON(STORAGE_KEYS.videos, []);
-      const wrap = document.getElementById("studio-videos-list");
-      if (!videos.length) {
-        wrap.innerHTML = `<div class="card" style="color:var(--text-muted);">No edited videos uploaded yet.</div>`;
-        return;
-      }
-      wrap.innerHTML = videos.map(v => `
-        <div class="card">
-          <strong>${v.title}</strong>
-          <div style="color:var(--text-muted);font-size:0.8rem;margin:6px 0 12px;">Uploaded: ${v.uploadedAt}</div>
-          <a class="btn primary" href="${v.url}" target="_blank" rel="noopener noreferrer" download>Download Video</a>
+      body.innerHTML = `
+        ${cart.map(i => `<div class="cart-item"><div style="display:flex; justify-content:space-between;"><strong>${escapeHtml(i.name)}</strong><strong style="color:var(--gold-bright);">${formatINR(i.price * i.qty)}</strong></div><div class="qty-controls"><button class="qty-btn" onclick="updateCartQty('${escapeHtml(i.serviceId)}',-1)">−</button><span>${i.qty}</span><button class="qty-btn" onclick="updateCartQty('${escapeHtml(i.serviceId)}',1)">+</button></div></div>`).join("")}
+        <div style="display:flex; gap:8px;">
+          <input id="cartCouponInput" class="input-field" value="${escapeHtml(appliedCouponCode)}" placeholder="Coupon code" style="text-transform:uppercase;" />
+          <button type="button" class="btn btn-outline btn-sm" onclick="appliedCouponCode=(document.getElementById('cartCouponInput').value||'').trim().toUpperCase(); renderCartDrawer();">Apply</button>
         </div>
-      `).join("");
+        <div class="summary-box">
+          <div style="display:flex; justify-content:space-between;"><span>Subtotal</span><span>${formatINR(subtotal)}</span></div>
+          <div style="display:flex; justify-content:space-between;"><span>Discount</span><span>− ${formatINR(discount)}</span></div>
+          <div style="display:flex; justify-content:space-between; font-weight:700; color:var(--gold-bright);"><span>Total</span><span>${formatINR(total)}</span></div>
+          <div class="advance-highlight">15% Advance: <strong>${formatINR(adv)}</strong> • Balance: ${formatINR(total - adv)}</div>
+        </div>
+        <form onsubmit="confirmBookingOrder(event)" style="display:grid; gap:10px;">
+          <input id="bookingNameInput" class="input-field" value="${escapeHtml(session && session.customerName ? session.customerName : "")}" placeholder="Full Name" required />
+          <input id="bookingPhoneInput" class="input-field" value="${escapeHtml(session && session.phone ? session.phone : "")}" placeholder="Mobile Number" required />
+          <input id="bookingDateInput" type="date" class="input-field" min="${today}" required />
+          <input id="bookingNotesInput" class="input-field" placeholder="Venue / Notes" />
+          <button class="btn btn-gold">Confirm Booking</button>
+        </form>`;
+    }
+    function confirmBookingOrder(e) {
+      e.preventDefault();
+      const cart = StudioDB.getCart(); if (!cart.length) return;
+      const subtotal = cart.reduce((a, b) => a + b.price * b.qty, 0);
+      const foundCoupon = appliedCouponCode ? StudioDB.getCoupons().find(c => c.code === appliedCouponCode && c.active && subtotal >= c.minOrder) : null;
+      const discount = foundCoupon ? (foundCoupon.type === "percent" ? Math.round((subtotal * foundCoupon.value) / 100) : Math.min(subtotal, foundCoupon.value)) : 0;
+      const total = Math.max(0, subtotal - discount);
+      const adv = Math.round(total * STUDIO_CONFIG.advanceRate);
+      const id = "BK-" + Date.now().toString().slice(-6);
+      const bookings = StudioDB.getBookings();
+      bookings.unshift({
+        id,
+        customerName: document.getElementById("bookingNameInput").value.trim(),
+        customerPhone: document.getElementById("bookingPhoneInput").value.trim(),
+        eventDate: document.getElementById("bookingDateInput").value,
+        notes: document.getElementById("bookingNotesInput").value.trim(),
+        items: cart, subtotal, discount, total, advanceAmount: adv, balanceAmount: total - adv,
+        upiRef: "", advanceVerified: false, status: "Pending"
+      });
+      StudioDB.saveBookings(bookings); StudioDB.saveCart([]); appliedCouponCode = ""; updateCartBadge();
+      activeBookingPaymentId = id; renderCartDrawer(); showToast(`Booking ${id} saved!`);
+    }
+    function submitPaymentReference(e) {
+      e.preventDefault();
+      const bookings = StudioDB.getBookings(); const b = bookings.find(x => x.id === activeBookingPaymentId);
+      if (!b) return; b.upiRef = document.getElementById("upiRefSubmitInput").value.trim();
+      StudioDB.saveBookings(bookings); renderCartDrawer(); showToast("Payment reference saved!");
+    }
+    function sendConfirmedBookingToWhatsApp(id) {
+      const b = StudioDB.getBookings().find(x => x.id === id); if (!b) return;
+      const msg = `*Booking — ${STUDIO_CONFIG.studioName}*\nID: ${b.id}\nName: ${b.customerName}\nDate: ${b.eventDate}\nTotal: ${formatINR(b.total)}\n15% Advance: ${formatINR(b.advanceAmount)}\nUPI Ref: ${b.upiRef || "Pending"}`;
+      window.open(buildWhatsAppUrl(msg), "_blank", "noopener");
     }
 
-    function renderOwnerInquiries() {
-      const inquiries = loadJSON(STORAGE_KEYS.inquiries, []);
-      const wrap = document.getElementById("owner-inquiries");
-      if (!inquiries.length) {
-        wrap.innerHTML = `<div style="color:var(--text-muted);">No checkout inquiries recorded yet.</div>`;
-        return;
-      }
-      wrap.innerHTML = inquiries.map(item => `
-        <div class="card" style="margin-bottom:10px;">
-          <div class="row"><strong>${item.name}</strong><span class="badge">${item.date || "No date"}</span></div>
-          <div style="color:var(--text-muted);font-size:0.88rem;margin-top:6px;">
-            Mobile: ${item.phone} &bull; ${item.notes || item.services.join(", ")}
+    // ALBUM
+    function handleAlbumUnlock(e) {
+      e.preventDefault();
+      const pin = document.getElementById("albumPinInput").value.trim().toUpperCase();
+      const match = StudioDB.getAlbums().find(a => a.pin.toUpperCase() === pin);
+      if (!match) { showToast("Invalid PIN."); return; }
+      unlockedAlbumId = match.id;
+      document.getElementById("albumPinView").classList.add("hidden");
+      document.getElementById("albumGalleryView").classList.remove("hidden");
+      renderAlbumGallery();
+    }
+    function lockAlbumGallery() { unlockedAlbumId = null; document.getElementById("albumGalleryView").classList.add("hidden"); document.getElementById("albumPinView").classList.remove("hidden"); }
+    function setGalleryFilter(m) { galleryFilter = m; document.getElementById("tabAllPhotos").classList.toggle("active", m === "all"); document.getElementById("tabSelectedPhotos").classList.toggle("active", m === "selected"); renderAlbumGallery(); }
+    function renderAlbumGallery() {
+      const alb = StudioDB.getAlbums().find(a => a.id === unlockedAlbumId); if (!alb) return;
+      const sel = selectedPhotoMap[alb.id] || (selectedPhotoMap[alb.id] = new Set());
+      document.getElementById("activeAlbumTitle").textContent = alb.eventName;
+      document.getElementById("selectionCounterText").textContent = `Selected: ${sel.size} / ${alb.maxSelection}`;
+      const photos = galleryFilter === "selected" ? alb.photos.filter(p => sel.has(p.filename)) : alb.photos;
+      const wm = generateWatermarkMarkup();
+      document.getElementById("albumPhotoGrid").innerHTML = photos.map((p, i) => `
+        <div class="photo-card ${sel.has(p.filename) ? "selected" : ""}">
+          <div class="photo-frame" onclick="openLightbox(${i})">
+            <img class="preview-photo" src="${escapeHtml(p.url)}" alt="${escapeHtml(p.filename)}" draggable="false" />
+            <div class="photo-watermark">${wm}</div>
+            <div class="photo-shield" oncontextmenu="return false"></div>
+            <button type="button" class="photo-heart-btn ${sel.has(p.filename) ? "selected" : ""}" onclick="event.stopPropagation(); togglePhotoSelection('${escapeHtml(p.filename)}')">♥</button>
+          </div>
+          <div class="photo-meta"><span>${escapeHtml(p.filename)}</span></div>
+        </div>`).join("");
+    }
+    function togglePhotoSelection(fn) {
+      const alb = StudioDB.getAlbums().find(a => a.id === unlockedAlbumId); if (!alb) return;
+      const sel = selectedPhotoMap[alb.id] || (selectedPhotoMap[alb.id] = new Set());
+      sel.has(fn) ? sel.delete(fn) : sel.add(fn); renderAlbumGallery();
+    }
+    function openLightbox(i) {
+      lightboxIndex = i; const alb = StudioDB.getAlbums().find(a => a.id === unlockedAlbumId); if (!alb) return;
+      document.getElementById("lightboxWatermark").innerHTML = generateWatermarkMarkup();
+      document.getElementById("lightboxImg").src = alb.photos[i].url;
+      document.getElementById("lightboxFilename").textContent = alb.photos[i].filename;
+      document.getElementById("lightboxModal").classList.add("open");
+    }
+    function closeLightbox() { document.getElementById("lightboxModal").classList.remove("open"); }
+    function navigateLightbox(d) { const alb = StudioDB.getAlbums().find(a => a.id === unlockedAlbumId); if (!alb) return; lightboxIndex = (lightboxIndex + d + alb.photos.length) % alb.photos.length; openLightbox(lightboxIndex); }
+    function toggleCurrentLightboxSelect() { const alb = StudioDB.getAlbums().find(a => a.id === unlockedAlbumId); if (!alb) return; togglePhotoSelection(alb.photos[lightboxIndex].filename); }
+    function copySelectedFilenames() { const alb = StudioDB.getAlbums().find(a => a.id === unlockedAlbumId); if (!alb) return; const list = Array.from(selectedPhotoMap[alb.id] || []); if (!list.length) return showToast("Select photos first."); navigator.clipboard.writeText(list.join(", ")).then(() => showToast("Copied!")); }
+    function sendSelectionToWhatsApp() { const alb = StudioDB.getAlbums().find(a => a.id === unlockedAlbumId); if (!alb) return; const list = Array.from(selectedPhotoMap[alb.id] || []); if (!list.length) return showToast("Select photos first."); window.open(buildWhatsAppUrl(`*Album Selection — ${alb.eventName}*\n${list.join(", ")}`), "_blank"); }
+
+    // OWNER PORTAL
+    function assertOwnerRole() { const s = StudioDB.getSession(); return s && s.role === "owner"; }
+    function openOwnerPortal() {
+      if (!assertOwnerRole()) { showToast("Login with Owner Portal ID first."); return; }
+      editingServiceId = null;
+      document.getElementById("ownerPortalModal").classList.add("open");
+      switchOwnerTab(currentOwnerTab);
+    }
+    function closeOwnerPortal() { document.getElementById("ownerPortalModal").classList.remove("open"); editingServiceId = null; }
+    function switchOwnerTab(tab) {
+      if (!assertOwnerRole()) return;
+      currentOwnerTab = tab;
+      document.querySelectorAll(".owner-tab").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+      renderOwnerTab();
+    }
+    function renderOwnerTab() {
+      if (!assertOwnerRole()) return;
+      const c = document.getElementById("ownerTabContent");
+      if (currentOwnerTab === "customers") renderOwnerCustomersTab(c);
+      else if (currentOwnerTab === "jobs") renderOwnerJobsTab(c);
+      else if (currentOwnerTab === "services") renderOwnerServicesTab(c);
+      else if (currentOwnerTab === "coupons") renderOwnerCouponsTab(c);
+      else if (currentOwnerTab === "albums") renderOwnerAlbumsTab(c);
+      else renderOwnerBookingsLedgerTab(c);
+    }
+
+    // OWNER: CUSTOMER PINS (FREE LOGIN MANAGEMENT)
+    function renderOwnerCustomersTab(container) {
+      const customers = StudioDB.getCustomers();
+      container.innerHTML = `<div class="owner-grid-2">
+        <div class="owner-box">
+          <h4 class="font-display" style="color:var(--gold-bright); margin-bottom:12px;">Generate Customer PIN</h4>
+          <form onsubmit="saveOwnerCustomerPin(event)" style="display:grid; gap:10px;">
+            <input id="custNameInput" class="input-field" placeholder="Customer Name" required />
+            <input id="custPhoneInput" class="input-field" placeholder="10-Digit Mobile Number" maxlength="10" inputmode="numeric" required />
+            <div style="display:flex; gap:8px;">
+              <input id="custPinInput" class="input-field" placeholder="4-Digit PIN" maxlength="8" required />
+              <button type="button" class="btn btn-outline btn-sm" onclick="document.getElementById('custPinInput').value=String(Math.floor(1000+Math.random()*9000))">Random</button>
+            </div>
+            <button type="submit" class="btn btn-gold btn-sm">Save Customer PIN</button>
+          </form>
+        </div>
+        <div class="owner-box">
+          <h4 class="font-display" style="color:#fff; margin-bottom:12px;">Saved Customers (${customers.length})</h4>
+          <div class="owner-list">${customers.map(c => `<div class="owner-row">
+            <div>
+              <strong>${escapeHtml(c.name)}</strong>
+              <div style="font-size:0.82rem; color:var(--gold-primary);">Mobile: ${escapeHtml(c.phone)} • PIN: <strong style="color:#fff; font-family:monospace;">${escapeHtml(c.pin)}</strong></div>
+            </div>
+            <div style="display:flex; gap:6px;">
+              <button type="button" class="btn btn-outline btn-sm" onclick="sendCustomerPinWhatsApp('${escapeHtml(c.phone)}','${escapeHtml(c.name)}','${escapeHtml(c.pin)}')">Send WhatsApp</button>
+              <button type="button" class="btn btn-danger btn-sm" onclick="deleteOwnerCustomer('${escapeHtml(c.id)}')">Delete</button>
+            </div>
+          </div>`).join("") || `<p style="color:var(--text-muted);">No customer PINs created yet.</p>`}</div>
+        </div>
+      </div>`;
+    }
+    function saveOwnerCustomerPin(e) {
+      e.preventDefault(); if (!assertOwnerRole()) return;
+      const name = document.getElementById("custNameInput").value.trim();
+      const phone = document.getElementById("custPhoneInput").value.replace(/\D/g, "");
+      const pin = document.getElementById("custPinInput").value.trim();
+      if (phone.length !== 10) { showToast("Enter a valid 10-digit mobile number."); return; }
+      const list = StudioDB.getCustomers();
+      const idx = list.findIndex(c => c.phone === phone);
+      const record = { id: idx !== -1 ? list[idx].id : "cust-" + Date.now(), name, phone, pin, createdAt: new Date().toISOString().split("T")[0] };
+      if (idx !== -1) list[idx] = record; else list.unshift(record);
+      StudioDB.saveCustomers(list);
+      renderOwnerTab();
+      showToast(`PIN saved for ${name} (${pin})`);
+    }
+    function sendCustomerPinWhatsApp(phone, name, pin) {
+      const msg = `Vanakkam ${name}!\n\nYour login details for *Anbudan Digital Studio*:\nMobile: ${phone}\nPIN: ${pin}\n\nThank you for choosing us!`;
+      window.open(buildWhatsAppUrl(msg, phone), "_blank", "noopener");
+    }
+    function deleteOwnerCustomer(id) {
+      StudioDB.saveCustomers(StudioDB.getCustomers().filter(c => c.id !== id));
+      renderOwnerTab(); showToast("Customer PIN deleted.");
+    }
+
+    // OWNER: WORKERS & JOBS
+    function renderOwnerJobsTab(container) {
+      const jobs = StudioDB.getJobs();
+      const today = new Date().toISOString().split("T")[0];
+      container.innerHTML = `<div class="owner-grid-2">
+        <div class="owner-box">
+          <h4 class="font-display" style="color:var(--gold-bright); margin-bottom:12px;">Create Worker Job</h4>
+          <form onsubmit="createWorkerJob(event)" style="display:grid; gap:10px;">
+            <input id="jobTitle" class="input-field" placeholder="Job Title" required />
+            <input id="jobWorker" class="input-field" placeholder="Assigned Worker Name or All" required />
+            <input id="jobDate" type="date" class="input-field" value="${today}" required />
+            <input id="jobTime" type="time" class="input-field" value="09:00" required />
+            <input id="jobLocation" class="input-field" placeholder="Location / Venue" required />
+            <textarea id="jobNotes" class="input-field" rows="2" placeholder="Notes"></textarea>
+            <button class="btn btn-gold btn-sm">Assign Job</button>
+          </form>
+        </div>
+        <div class="owner-box">
+          <h4 class="font-display" style="color:#fff; margin-bottom:12px;">Assigned Jobs (${jobs.length})</h4>
+          <div class="owner-list">${jobs.map(j => `<div class="owner-row">
+            <div><strong>${escapeHtml(j.title)}</strong> <span style="color:var(--gold-primary);">• ${escapeHtml(j.workerName)}</span><div style="font-size:0.8rem; color:var(--text-muted);">📅 ${escapeHtml(j.date)} ⏰ ${escapeHtml(j.time)} 📍 ${escapeHtml(j.location)}</div></div>
+            <div style="display:flex; gap:6px;">
+              <select class="input-field" style="width:auto; padding:5px 8px;" onchange="ownerUpdateJobStatus('${escapeHtml(j.id)}',this.value)">
+                <option value="Assigned" ${j.status==="Assigned"?"selected":""}>Assigned</option>
+                <option value="In Progress" ${j.status==="In Progress"?"selected":""}>In Progress</option>
+                <option value="Completed" ${j.status==="Completed"?"selected":""}>Completed</option>
+              </select>
+              <button class="btn btn-danger btn-sm" onclick="deleteWorkerJob('${escapeHtml(j.id)}')">Delete</button>
+            </div>
+          </div>`).join("") || `<p style="color:var(--text-muted);">No jobs created yet.</p>`}</div>
+        </div>
+      </div>`;
+    }
+    function createWorkerJob(e) {
+      e.preventDefault(); if (!assertOwnerRole()) return;
+      const jobs = StudioDB.getJobs();
+      jobs.unshift({ id: "job-"+Date.now(), title: document.getElementById("jobTitle").value.trim(), workerName: document.getElementById("jobWorker").value.trim(), date: document.getElementById("jobDate").value, time: document.getElementById("jobTime").value, location: document.getElementById("jobLocation").value.trim(), notes: document.getElementById("jobNotes").value.trim(), status: "Assigned" });
+      StudioDB.saveJobs(jobs); renderOwnerTab(); showToast("Job assigned!");
+    }
+    function ownerUpdateJobStatus(id, status) { const jobs = StudioDB.getJobs(); const t = jobs.find(j=>j.id===id); if(t) t.status=status; StudioDB.saveJobs(jobs); renderOwnerTab(); showToast("Job status updated!"); }
+    function deleteWorkerJob(id) { StudioDB.saveJobs(StudioDB.getJobs().filter(j=>j.id!==id)); renderOwnerTab(); showToast("Job deleted."); }
+
+    // OWNER: SERVICES
+    function renderOwnerServicesTab(container) {
+      const services = StudioDB.getServices();
+      const ed = editingServiceId ? services.find(s => s.id === editingServiceId) : null;
+      const cats = SERVICE_CATEGORIES.filter(c => c !== "All");
+      container.innerHTML = `<div class="owner-grid-2">
+        <div class="owner-box">
+          <h4 class="font-display" style="color:var(--gold-bright); margin-bottom:12px;">${ed ? "Edit Service" : "Add Service"}</h4>
+          <form onsubmit="saveOwnerService(event)" style="display:grid; gap:10px;">
+            <input id="ownSrvName" class="input-field" value="${escapeHtml(ed?ed.name:"")}" placeholder="Service Name" required />
+            <select id="ownSrvCat" class="input-field">${cats.map(c => `<option value="${escapeHtml(c)}" ${ed&&ed.category===c?"selected":""}>${escapeHtml(c)}</option>`).join("")}</select>
+            <input id="ownSrvPrice" type="number" class="input-field" min="1" value="${ed?ed.price:""}" placeholder="Rate (₹)" required />
+            <input id="ownSrvImg" class="input-field" value="${escapeHtml(ed?ed.imageUrl:"")}" placeholder="Image URL (optional)" />
+            <textarea id="ownSrvDesc" class="input-field" rows="2" placeholder="Description" required>${escapeHtml(ed?ed.description:"")}</textarea>
+            <div style="display:flex; gap:8px;">
+              <button class="btn btn-gold btn-sm">${ed ? "Update" : "Add"}</button>
+              ${ed ? `<button type="button" class="btn btn-ghost btn-sm" onclick="editingServiceId=null; renderOwnerTab();">Cancel</button>` : ""}
+            </div>
+          </form>
+        </div>
+        <div class="owner-box">
+          <h4 class="font-display" style="color:#fff; margin-bottom:12px;">Services (${services.length})</h4>
+          <div class="owner-list">${services.map(s => `<div class="owner-row">
+            <div><strong>${escapeHtml(s.name)}</strong><div style="font-size:0.8rem; color:var(--gold-primary);">${escapeHtml(s.category)} • ${formatINR(s.price)}</div></div>
+            <div style="display:flex; gap:6px;">
+              <button class="btn btn-outline btn-sm" onclick="editingServiceId='${escapeHtml(s.id)}'; renderOwnerTab();">Edit</button>
+              <button class="btn btn-danger btn-sm" onclick="deleteOwnerService('${escapeHtml(s.id)}')">Delete</button>
+            </div>
+          </div>`).join("")}</div>
+        </div>
+      </div>`;
+    }
+    function saveOwnerService(e) {
+      e.preventDefault(); if (!assertOwnerRole()) return;
+      const list = StudioDB.getServices();
+      const item = { id: editingServiceId || "srv-"+Date.now(), name: document.getElementById("ownSrvName").value.trim(), category: document.getElementById("ownSrvCat").value, price: Number(document.getElementById("ownSrvPrice").value), imageUrl: document.getElementById("ownSrvImg").value.trim(), description: document.getElementById("ownSrvDesc").value.trim() };
+      if (editingServiceId) { const i = list.findIndex(x=>x.id===editingServiceId); if(i!==-1) list[i]=item; editingServiceId=null; } else list.push(item);
+      StudioDB.saveServices(list); renderServices(); renderOwnerTab(); showToast("Service saved!");
+    }
+    function deleteOwnerService(id) { StudioDB.saveServices(StudioDB.getServices().filter(s=>s.id!==id)); renderServices(); renderOwnerTab(); showToast("Service deleted."); }
+
+    // OWNER: COUPONS
+    function renderOwnerCouponsTab(container) {
+      const coupons = StudioDB.getCoupons();
+      container.innerHTML = `<div class="owner-grid-2">
+        <div class="owner-box">
+          <h4 class="font-display" style="color:var(--gold-bright); margin-bottom:12px;">Add Coupon</h4>
+          <form onsubmit="saveOwnerCoupon(event)" style="display:grid; gap:10px;">
+            <input id="ownCpnCode" class="input-field" placeholder="CODE" style="text-transform:uppercase;" required />
+            <select id="ownCpnType" class="input-field"><option value="percent">Percent (%)</option><option value="flat">Flat (₹)</option></select>
+            <input id="ownCpnVal" type="number" class="input-field" min="1" placeholder="Discount Value" required />
+            <input id="ownCpnMin" type="number" class="input-field" min="0" value="500" placeholder="Min Order (₹)" required />
+            <button class="btn btn-gold btn-sm">Add Coupon</button>
+          </form>
+        </div>
+        <div class="owner-box">
+          <div class="owner-list">${coupons.map(c => `<div class="owner-row">
+            <div><strong style="color:var(--gold-bright);">${escapeHtml(c.code)}</strong> <span style="font-size:0.8rem; color:var(--text-muted);">${c.type==="percent"?c.value+"%":formatINR(c.value)} OFF • ${c.active?"Active":"Disabled"}</span></div>
+            <div style="display:flex; gap:6px;">
+              <button class="btn btn-outline btn-sm" onclick="toggleOwnerCoupon('${escapeHtml(c.id)}')">${c.active?"Disable":"Enable"}</button>
+              <button class="btn btn-danger btn-sm" onclick="deleteOwnerCoupon('${escapeHtml(c.id)}')">Delete</button>
+            </div>
+          </div>`).join("")}</div>
+        </div>
+      </div>`;
+    }
+    function saveOwnerCoupon(e) {
+      e.preventDefault(); const list = StudioDB.getCoupons();
+      list.push({ id: "cpn-"+Date.now(), code: document.getElementById("ownCpnCode").value.trim().toUpperCase(), type: document.getElementById("ownCpnType").value, value: Number(document.getElementById("ownCpnVal").value), minOrder: Number(document.getElementById("ownCpnMin").value), active: true });
+      StudioDB.saveCoupons(list); renderPublicCouponChips(); renderOwnerTab(); showToast("Coupon added!");
+    }
+    function toggleOwnerCoupon(id) { const list = StudioDB.getCoupons(); const c = list.find(x=>x.id===id); if(c) c.active=!c.active; StudioDB.saveCoupons(list); renderPublicCouponChips(); renderOwnerTab(); showToast("Coupon updated!"); }
+    function deleteOwnerCoupon(id) { StudioDB.saveCoupons(StudioDB.getCoupons().filter(x=>x.id!==id)); renderPublicCouponChips(); renderOwnerTab(); showToast("Coupon deleted."); }
+
+    // OWNER: ALBUMS WITH BULK UPLOAD
+    function renderOwnerAlbumsTab(container) {
+      const albums = StudioDB.getAlbums();
+      container.innerHTML = `<div class="owner-grid-2">
+        <div style="display:grid; gap:14px;">
+          <div class="owner-box">
+            <h4 class="font-display" style="color:var(--gold-bright); margin-bottom:10px;">Create Album</h4>
+            <form onsubmit="createOwnerAlbum(event)" style="display:grid; gap:9px;">
+              <input id="ownAlbName" class="input-field" placeholder="Event Name" required />
+              <input id="ownAlbPin" class="input-field" placeholder="PIN" style="text-transform:uppercase;" required />
+              <input id="ownAlbLimit" type="number" class="input-field" value="60" min="1" required />
+              <button class="btn btn-gold btn-sm">Create</button>
+            </form>
+          </div>
+          <div class="owner-box">
+            <h4 class="font-display" style="color:var(--gold-bright); margin-bottom:10px;">Bulk Upload Photo Proofs</h4>
+            <form onsubmit="addOwnerBulkPhotos(event)" style="display:grid; gap:9px;">
+              <select id="ownPhotoAlb" class="input-field" required>${albums.map(a=>`<option value="${escapeHtml(a.id)}">${escapeHtml(a.eventName)} (${escapeHtml(a.pin)})</option>`).join("")}</select>
+              <input id="ownPhotoFiles" type="file" class="input-field" accept="image/*" multiple required />
+              <small style="color:var(--text-muted); font-size:0.76rem;">Select multiple photos at once. Exact filenames are preserved automatically.</small>
+              <button type="submit" class="btn btn-gold btn-sm">Upload Selected Photos</button>
+            </form>
           </div>
         </div>
-      `).join("");
+        <div class="owner-box">
+          <div class="owner-list">${albums.map(a => `<div class="owner-row" style="flex-direction:column; align-items:stretch;">
+            <div style="display:flex; justify-content:space-between;"><div><strong>${escapeHtml(a.eventName)}</strong> <span style="color:var(--gold-primary);">PIN: ${escapeHtml(a.pin)} • ${a.photos.length} photos</span></div><button class="btn btn-danger btn-sm" onclick="deleteOwnerAlbum('${escapeHtml(a.id)}')">Delete</button></div>
+            <div style="display:flex; flex-wrap:wrap; gap:6px; margin-top:6px;">${a.photos.map(p=>`<span style="background:#1d1d1d; padding:3px 8px; border-radius:6px; font-family:monospace; font-size:0.75rem;">${escapeHtml(p.filename)} <button onclick="removeOwnerPhoto('${escapeHtml(a.id)}','${escapeHtml(p.id)}')" style="background:none;border:none;color:#ff8585;cursor:pointer;">×</button></span>`).join("")}</div>
+          </div>`).join("")}</div>
+        </div>
+      </div>`;
     }
+    function createOwnerAlbum(e) { e.preventDefault(); const list = StudioDB.getAlbums(); list.push({ id:"alb-"+Date.now(), eventName:document.getElementById("ownAlbName").value.trim(), pin:document.getElementById("ownAlbPin").value.trim().toUpperCase(), maxSelection:Number(document.getElementById("ownAlbLimit").value), photos:[] }); StudioDB.saveAlbums(list); renderOwnerTab(); showToast("Album created!"); }
+    function compressImageToDataUrl(file, maxWidth = 1000, quality = 0.72) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onerror = reject;
+        reader.onload = () => {
+          const img = new Image();
+          img.onerror = reject;
+          img.onload = () => {
+            const scale = Math.min(1, maxWidth / img.width);
+            const canvas = document.createElement("canvas");
+            canvas.width = Math.round(img.width * scale);
+            canvas.height = Math.round(img.height * scale);
+            canvas.getContext("2d").drawImage(img, 0, 0, canvas.width, canvas.height);
+            resolve(canvas.toDataURL("image/jpeg", quality));
+          };
+          img.src = reader.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+    async function addOwnerBulkPhotos(e) {
+      e.preventDefault();
+      const albId = document.getElementById("ownPhotoAlb").value;
+      const files = Array.from(document.getElementById("ownPhotoFiles").files || []);
+      if (!files.length) return;
+      const list = StudioDB.getAlbums();
+      const alb = list.find(x => x.id === albId);
+      if (!alb) return;
+      showToast(`Compressing & uploading ${files.length} photo(s)...`);
+      let added = 0;
+      for (const file of files) {
+        try {
+          const dataUrl = await compressImageToDataUrl(file, 1000, 0.72);
+          alb.photos.push({ id: "p-" + Date.now() + "-" + Math.random().toString(36).slice(2, 6), filename: file.name, url: dataUrl });
+          added++;
+        } catch (err) { console.error(err); }
+      }
+      try {
+        StudioDB.saveAlbums(list);
+        if (unlockedAlbumId === alb.id) renderAlbumGallery();
+        renderOwnerTab();
+        showToast(`${added} photo proof(s) uploaded!`);
+      } catch {
+        showToast("Browser storage full. Remove old photos or connect cloud storage for large weddings.");
+      }
+    }
+    function removeOwnerPhoto(albId, pId) { const list = StudioDB.getAlbums(); const a = list.find(x=>x.id===albId); if(!a) return; a.photos=a.photos.filter(p=>p.id!==pId); StudioDB.saveAlbums(list); if(unlockedAlbumId===albId) renderAlbumGallery(); renderOwnerTab(); showToast("Photo removed."); }
+    function deleteOwnerAlbum(id) { StudioDB.saveAlbums(StudioDB.getAlbums().filter(a=>a.id!==id)); if(unlockedAlbumId===id) lockAlbumGallery(); renderOwnerTab(); showToast("Album deleted."); }
 
-    renderServices();
-    syncNotesWithServices();
-    renderStudioVideos();
-    renderOwnerInquiries();
+    // OWNER: BOOKINGS & LEDGER
+    function renderOwnerBookingsLedgerTab(container) {
+      const bookings = StudioDB.getBookings();
+      const ledger = StudioDB.getLedger();
+      const inc = ledger.filter(x=>x.type==="Income").reduce((s,x)=>s+x.amount,0);
+      const exp = ledger.filter(x=>x.type==="Expense").reduce((s,x)=>s+x.amount,0);
+      const today = new Date().toISOString().split("T")[0];
+      container.innerHTML = `<div style="display:grid; gap:18px;">
+        <div class="owner-box">
+          <h4 class="font-display" style="color:var(--gold-bright); margin-bottom:10px;">Bookings (${bookings.length})</h4>
+          <div class="owner-list">${bookings.map(b => `<div class="owner-row">
+            <div><strong>${escapeHtml(b.customerName)}</strong> (${escapeHtml(b.id)}) • ${escapeHtml(b.eventDate)} • Total ${formatINR(b.total)} • 15% Adv ${formatINR(b.advanceAmount)} • Ref: ${escapeHtml(b.upiRef||"Pending")}</div>
+            <div style="display:flex; gap:6px;">
+              <button class="btn btn-outline btn-sm" onclick="toggleAdvVerify('${escapeHtml(b.id)}')">${b.advanceVerified?"Verified":"Verify Adv"}</button>
+              <select class="input-field" style="width:auto; padding:5px 8px;" onchange="setBookingStatus('${escapeHtml(b.id)}',this.value)"><option ${b.status==="Pending"?"selected":""}>Pending</option><option ${b.status==="Confirmed"?"selected":""}>Confirmed</option><option ${b.status==="Completed"?"selected":""}>Completed</option></select>
+              <button class="btn btn-danger btn-sm" onclick="delBooking('${escapeHtml(b.id)}')">Delete</button>
+            </div>
+          </div>`).join("") || `<p style="color:var(--text-muted);">No bookings yet.</p>`}</div>
+        </div>
+        <div class="owner-grid-2">
+          <div class="owner-box">
+            <h4 class="font-display" style="color:var(--gold-bright); margin-bottom:10px;">Add Ledger Entry</h4>
+            <form onsubmit="addLedgerEntry(event)" style="display:grid; gap:9px;">
+              <input id="ledTitle" class="input-field" placeholder="Description" required />
+              <select id="ledType" class="input-field"><option value="Income">Income</option><option value="Expense">Expense</option></select>
+              <input id="ledAmt" type="number" class="input-field" min="1" placeholder="Amount (₹)" required />
+              <input id="ledDate" type="date" class="input-field" value="${today}" required />
+              <button class="btn btn-gold btn-sm">Add Entry</button>
+            </form>
+          </div>
+          <div class="owner-box">
+            <div class="ledger-summary">
+              <div class="ledger-stat"><span>Income</span><strong style="display:block; color:var(--success-green);">${formatINR(inc)}</strong></div>
+              <div class="ledger-stat"><span>Expense</span><strong style="display:block; color:#ff8585;">${formatINR(exp)}</strong></div>
+              <div class="ledger-stat"><span>Net Profit</span><strong style="display:block; color:var(--gold-bright);">${formatINR(inc-exp)}</strong></div>
+            </div>
+            <div class="owner-list">${ledger.map(e => `<div class="owner-row"><div><strong>${escapeHtml(e.title)}</strong> <span style="color:var(--text-muted); font-size:0.8rem;">${escapeHtml(e.date)}</span></div><div style="display:flex; gap:8px; align-items:center;"><strong style="color:${e.type==="Income"?"var(--success-green)":"#ff8585"};">${e.type==="Income"?"+":"−"} ${formatINR(e.amount)}</strong><button class="btn btn-danger btn-sm" onclick="delLedger('${escapeHtml(e.id)}')">×</button></div></div>`).join("")}</div>
+          </div>
+        </div>
+      </div>`;
+    }
+    function toggleAdvVerify(id) { const b = StudioDB.getBookings(); const t = b.find(x=>x.id===id); if(t){ t.advanceVerified=!t.advanceVerified; if(t.advanceVerified) t.status="Confirmed"; } StudioDB.saveBookings(b); renderOwnerTab(); showToast("Advance updated!"); }
+    function setBookingStatus(id, s) { const b = StudioDB.getBookings(); const t = b.find(x=>x.id===id); if(t) t.status=s; StudioDB.saveBookings(b); renderOwnerTab(); showToast(`Status: ${s}`); }
+    function delBooking(id) { StudioDB.saveBookings(StudioDB.getBookings().filter(x=>x.id!==id)); renderOwnerTab(); showToast("Booking deleted."); }
+    function addLedgerEntry(e) { e.preventDefault(); const l = StudioDB.getLedger(); l.unshift({ id:"led-"+Date.now(), title:document.getElementById("ledTitle").value.trim(), type:document.getElementById("ledType").value, amount:Number(document.getElementById("ledAmt").value), date:document.getElementById("ledDate").value }); StudioDB.saveLedger(l); renderOwnerTab(); showToast("Entry added!"); }
+    function delLedger(id) { StudioDB.saveLedger(StudioDB.getLedger().filter(x=>x.id!==id)); renderOwnerTab(); showToast("Entry deleted."); }
+
+    document.addEventListener("DOMContentLoaded", () => { initBranding(); applySessionState(); });
   </script>
 </body>
 </html>
